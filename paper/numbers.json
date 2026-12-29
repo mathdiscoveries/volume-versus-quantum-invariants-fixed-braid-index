@@ -1,0 +1,94 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "word: exponent sum",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "word: one in H_4 at q^2 = -1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "word: Burau matrix",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "omega: Burau matrix",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "omega: not one in H_5 at order 5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "constant",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "determinants of twisted unknots",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ratio below the constant",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "constant": {
+      "auxiliary": false,
+      "key": "constant",
+      "note": "2 v_8/log(phi), cut",
+      "ratio": null,
+      "raw": "15.2276",
+      "tex": "15.2276",
+      "word": null
+    },
+    "tableKnots": {
+      "auxiliary": false,
+      "key": "tableKnots",
+      "note": "Listed closed 3-braids",
+      "ratio": null,
+      "raw": "528",
+      "tex": "528",
+      "word": "five hundred twenty-eight"
+    },
+    "tableRatio": {
+      "auxiliary": false,
+      "key": "tableRatio",
+      "note": "Largest ratio",
+      "ratio": null,
+      "raw": "15.0628",
+      "tex": "15.0628",
+      "word": null
+    },
+    "twistRange": {
+      "auxiliary": false,
+      "key": "twistRange",
+      "note": "Largest |m| in the sign test",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "wordLength": {
+      "auxiliary": false,
+      "key": "wordLength",
+      "note": "Letters of h_*",
+      "ratio": null,
+      "raw": "124",
+      "tex": "124",
+      "word": "one hundred twenty-four"
+    }
+  }
+}
