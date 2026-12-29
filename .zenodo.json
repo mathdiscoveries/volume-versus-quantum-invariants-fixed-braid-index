@@ -1,0 +1,297 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Unbounded hyperbolic volume among knots of fixed braid index sharing quantum invariants",
+  "description": "Lean 4 formalization of a result on braids and hyperbolic volume. (A) Let n ≥ 3, let N_1, ..., N_r (r ≥ 0) be normal subgroups of B_n, none contained in the centre, and let β be in B_n. There are c, C > 0, a natural number k_0, and pure braids h_k in every N_i, of exponent sum 0 and word length at most C·k, such that for all k ≥ k_0 and all integers m the closure of h_k β Δ^(2m) is hyperbolic with volume at least c·k. Assumes 21 theorems from the literature. (B) Let Q be a finite set of roots of unity without 1 and -1, v ≥ 0 an integer, R a finite family of pairs of a ribbon fusion category over C and a simple object, F a finite family of finite groups, and an integer b ≥ 1. Let I be the joint invariant of the HOMFLY slices at Q, the rational Vassiliev invariants of order at most v, the Reshetikhin–Turaev invariants for R and the homomorphism counts for F. These are equivalent: every fibre of I on knots of braid index at most b has bounded hyperbolic volume; the fibre of the unknot has; b ≤ 2, or b = 3 and q^2 = -1 for some q in Q. If b = 3 and some q in Q has q^2 = -1, every hyperbolic knot K of braid index 3 has vol(K) < (153/10)·log(det(K) + 2). If b ≥ 3 and no q in Q has q^2 = -1, every nonempty fibre is unbounded. If b ≥ 4 and some q in Q has q^2 = -1, the fibre of every knot of braid index at most 4 is unbounded. Assumes 30 theorems from the literature. (C) Let S be a finite set of roots of unity, J an oriented knot and an integer n ≥ max(3, b(J)). Assume that -1 is not in S, or that n ≥ 5 is odd, or that n = 4 and J is isotopic to the unknot. There are c > 0 and hyperbolic knots K_j, j = 0, 1, 2, ..., isotopic to closures of positive braids and of braid index n, with V_{K_j}(z) = V_J(z) for all z in S, u(K_j) = g(K_j), vol(K_j) ≥ c·g(K_j), and g(K_j) tending to infinity. Assumes 27 theorems from the literature. (D) Consider the fibres of the full Alexander polynomial on oriented knots of braid index at most b, for a natural number b. If b ≤ 3, every fibre has bounded hyperbolic volume. If b ≥ 5, every nonempty fibre is unbounded. If b = 4 and some nonempty fibre has bounded volume, the unreduced Burau representation of B_4 is faithful. Assumes 28 theorems from the literature. Together the four parts assume 33 theorems from the literature, which Mathlib does not have. A fifth compared theorem is the conjunction of the four parts and adds no result. Lean proves all of them from these assumptions. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "braid groups",
+    "hyperbolic volume",
+    "quantum knot invariants",
+    "Alexander polynomial",
+    "Jones polynomial"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25757603",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://mathdiscoveries.org/results/volume-versus-quantum-invariants-fixed-braid-index",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "10.1016/0370-2693(88)91603-6",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2140/pjm.1996.174.269",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:math/9805092",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:math/9904100",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1016/0040-9383(93)90030-Y",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1017/S0305004100063957",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1093/qmath/20.1.235",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/0040-9383(87)90009-7",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:0706.0020",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1402.2028",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:math/0606435",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:math/0411384",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:0710.0076",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:math/9805078",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2603.14585",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1211.4018",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.4064/-42-1-275-295",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF02684590",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF01418789",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1515/9781400839049",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2307/1969050",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1515/9781400881420",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1515/9781400839032",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:math/9804098",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.4171/GGD/662",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/978-3-662-12494-9",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/0166-8641(91)90050-V",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:math/9801045",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1090/S0273-0979-1982-15003-0",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1108.5748",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:math/0612138",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:0808.2716",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1007/BF02950718",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://www.mathnet.ru/eng/sm5359",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1007/978-0-387-68548-9",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2307/1971403",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1515/9781400882533",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1090/surv/205",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1090/pspum/032.2/520522",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2312.07339",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1007/BF02564622",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:math/9307233",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1090/S0002-9947-1987-0896009-2",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:0805.1447",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2411.08966",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:math/0409205",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1017/CBO9781139106993.009",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2140/pjm.2007.232.423",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1704.02344",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1406.7337",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2609.14931",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2607.05283",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ],
+  "notes": "Generated and checked by AI systems. No human mathematician has yet refereed the proof. The human author defined the scope, operated the automated workflow and curated the release."
+}

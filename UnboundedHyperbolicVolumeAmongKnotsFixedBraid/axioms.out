@@ -1,0 +1,2078 @@
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.kernel_principle_A' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.sharp_volume_dichotomy_B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.positive_braid_witnesses_C' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.whole_alexander_dichotomy_D' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braid_normal_subgroups_volume_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.adjSwap_braid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.adjSwap_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidOf_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidOf_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidOf_deltaStepWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidOf_fullTwistWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidOf_invWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidOf_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidOf_repeatWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidOf_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidPermHom_braidOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidPermHom_sigma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.burauGenInvMat_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.burauGenMat_braid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.burauGenMat_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.burauGenMat_mul_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.burauHomR_embedBraid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.burauHomR_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.burauHomR_sigma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.burauHom_braidOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.burauKer_inf_center_eq_bot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.delta3_pow4_not_mem_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.deltaStep_mul_sigma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.deltaStep_pow_mul_sigma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.det_burauGenMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.det_burauHomR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.embedBraid_braidOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.embedBraid_sigma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.exists_posWord_absorb_fullTwist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.exists_posWord_fullTwist_mul_inv_sigma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.expSumHom_braidOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.expSumHom_fullTwist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.expSumHom_sigma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.fullTwist_eq_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.hasExpSum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isPositiveWord_deltaStepWord' depends on axioms: [propext, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isPositiveWord_fullTwistWord' depends on axioms: [propext, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isPositiveWord_repeatWord' depends on axioms: [propext]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isPureBraid_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.pureBraidSubgroup_not_le_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.repeatWord_length' depends on axioms: [propext]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.sigma_braid_rel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.sigma_comm_rel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.sigma_pow_not_mem_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.wordExpSum_append' depends on axioms: [propext]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.wordExpSum_invWord' depends on axioms: [propext]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.wordExpSum_nil' depends on axioms: [propext]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.wordLength_le_of_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.wordLength_one_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.wordPerm_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.wordPerm_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.zeroExpSubgroup_not_le_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidIndex_eq_of_isotopic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.exists_braidWord_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.hasHypVolume_of_homeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.homCountKnot_eq_of_isotopic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.homeomorph_compl_of_isotopic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.homflyKnot_eq_of_braid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isHyperbolic_of_homeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isOrientPresCircle_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isOrientPresCircle_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isOrientPresCircle_trans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isOrientedKnot_of_isotopic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.orientedAmbientIsotopic_negTwist2_unknot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.orientedAmbientIsotopic_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.orientedAmbientIsotopic_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.orientedAmbientIsotopic_trans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.orientedAmbientIsotopic_unknot_special4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.range_closedBraidKnotMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.seifertGenus_eq_of_isotopic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.unknottingNumber_eq_of_isotopic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.vol_eq_of_homeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isResolvedSingularKnot_resolveSingularBraid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.countable_of_isHyperbolicGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.covolume_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.cuspArea_div_two_le_covolume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.cuspHeight_le_cuspSlopeLen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.measurePreserving_of_isHypIsometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.vol_eq_of_hasHypVolume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.arcGraph_adj_modActArc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.arcGraph_dist_modActArc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.arcIsotopic_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.arcIsotopic_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.arcIsotopic_trans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.arc_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidToModHom_braidOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidToModHom_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidToModHom_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.continuous_modActProj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.curveEncloses_homeo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.curveGraph_adj_modActCurve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.curveGraph_dist_modActCurve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.curveIsotopic_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.curveIsotopic_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.curveIsotopic_trans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.curve_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.dist_iterate_subadd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.fareyDet_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.geomInter_modActCurve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.gromovProd_add_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.gromovProd_lip_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.gromovProd_lip_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.gromovProd_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.gromovProd_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isEssentialArc_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isEssentialCurve_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isMinimalPMF_modActPMF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isOrientPresFixInf_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isOrientPresFixInf_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isOrientPresFixInf_trans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isPseudoAnosov_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isPseudoAnosov_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isotopicFixInf_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isotopicFixInf_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isotopicFixInf_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isotopicFixInf_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isotopicFixInf_trans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.iterate_modMul_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.le_stableTransLen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_2_0_pos_trans_n3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_2_1_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_2_2_trans_lower'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_2_3_gromov_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_2_4_pA_of_pos_trans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_2_5_normal_has_pA' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_2_6_not_fix_twist_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_2_7_inter_noncentral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_2_8_disjoint_foliation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modActArc_iterate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modActArc_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modActArc_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modActArc_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modActCurve_faithful' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modActCurve_iterate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modActCurve_mk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modActCurve_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modActCurve_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modActPMF_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modActPMF_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modActPMF_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modActProj_curveToProj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modActProj_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modActProj_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modGroup_eq_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modInv_eq_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modInv_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modMul_eq_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modMul_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modOne_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.pos_trans_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.sl2ActFarey_mk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.stableTransLen_basepoint_indep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.stableTransLen_curve_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.stableTransLen_curve_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.stableTransLen_le_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.stableTransLen_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.IsArcFromInfinity.exists_inverted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.IsArcFromInfinity.inverted_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.IsArcFromInfinity.isClosed_arcSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.IsArcFromInfinity.joinedIn_arc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.IsArcFromInfinity.joinedIn_compl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.IsArcFromInfinity.joinedIn_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.IsArcFromInfinity.joinedIn_of_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.card_add_end_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.card_add_ends_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.card_le_of_invariants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.card_le_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.compat_of_ends' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.count_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.eq_zero_of_log_on_circle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.exists_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.exists_log_of_lifts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.exponent_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.false_of_same_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.frontier_pathComponentIn_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.isBounded_of_inverted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.joinedIn_of_inverted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.joinedIn_union_of_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.tendsto_inv_sub_of_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.SupportedIn.apply_mem_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.SupportedIn.apply_of_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.SupportedIn.exists_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.SupportedIn.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.SupportedIn.refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.SupportedIn.symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.SupportedIn.trans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.ball_joinedIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.exists_curve_around' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.exists_first_hit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.exists_gather' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.exists_move' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.exists_move_in_ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.exists_nested_curves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.exists_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.exists_two_curves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.joinedIn_of_path_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.joinedIn_sdiff_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.joinedIn_sdiff_singleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.Radial.config' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.Radial.notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.Radial.sector_join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.angle_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.arcSet_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.continuous_pol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.exists_entry_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.exists_polar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.isArc_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.isArc_tamed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.mem_arcSet_tamed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.norm_pol_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.norm_tamed_of_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.pol_add_two_pi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.pol_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.tamed_of_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.tamed_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.arcBoundaryCurves_modActArc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.card_inter_two_circles_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.curveEncloses_of_isotopicFixInf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.curveGraph3_dist_le_one_and_reachable_of_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.curveGraph_dist_le_one_and_reachable_of_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.dist_triangle_of_reachable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.geomInter_eq_zero_of_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.geomInter_pullbackCircle_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isotopicFixInf_fix_puncture' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.joinedIn_arcCompl_of_isotopicFixInf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.one_le_abs_sub_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.pullbackCircle_encloses_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.pullbackCircle_isEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.range_pullbackCircle_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.IsEssentialArc.exists_isPlaneArc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.IsPlaneArc.end_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.IsPlaneArc.image_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.IsPlaneArc.joinedIn_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.IsPlaneArc.mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.IsPlaneArc.puncture_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.IsPlaneArc.tendsto_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.IsSide.condition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.IsSide.dist_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.IsSide.joinedIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.IsSide.notMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.IsSide.two_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Plane.IsArcFromInfinity.exists_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.arcBoundaryCurves_nonempty_and_diam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.dist_le_one_of_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.dist_le_two_of_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.dist_reachable_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.dist_reachable_trans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.exists_essentialArc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.exists_essential_circle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.exists_isSide_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.exists_side_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.joinedIn_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.joinedIn_subtype_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.norm_pullbackCircle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.IsSide.joined_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.arcBoundaryCurves_adj_dist_le_ten' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.dist_le_five_of_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.dist_le_six_of_joined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.dist_le_ten_of_config' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.dist_le_ten_of_ends_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ends_eq_of_not_joined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.eq_three_of_not_joined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.exists_left_out' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.exists_other_two' depends on axioms: [propext, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.exists_third' depends on axioms: [propext, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_2_9_arc_to_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.GaussInt.add_im' does not depend on any axioms
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.GaussInt.add_re' does not depend on any axioms
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.GaussInt.mul_im' does not depend on any axioms
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.GaussInt.mul_re' does not depend on any axioms
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.GaussInt.neg_im' does not depend on any axioms
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.GaussInt.neg_re' does not depend on any axioms
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.GaussInt.one_im' does not depend on any axioms
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.GaussInt.one_re' does not depend on any axioms
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.GaussInt.sub_im' does not depend on any axioms
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.GaussInt.sub_re' does not depend on any axioms
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.GaussInt.zero_im' does not depend on any axioms
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.GaussInt.zero_re' does not depend on any axioms
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.alexanderOfHOMFLY_eval_neg_one_mod_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.alexanderPolyKnot_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.alexanderPoly_unique_of_span_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.cycleCount_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.cycleCount_dist_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.cycleCount_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.cycleCount_mul_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.cycleCount_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.cycleCount_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.cycleCount_singleCycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.heckeRepR_braidOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.heckeRepR_sigma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.heckeStepR_braid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.heckeStepR_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.heckeStepR_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.heckeStepR_neg_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.heckeStepR_pos_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.heckeStepR_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.heckeStep_eq_heckeStepR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.heckeWordR_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.heckeWordR_eq_self_of_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.heckeWordR_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.heckeWordR_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.heckeWord_eq_heckeWordR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.homflyBraid_z_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.homflyEvalA_neg_one_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.homflyEvalA_one_coeff_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.homflyKnot_eq_homflyBraid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.homflySliceAt_eq_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.homflySliceKnot_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.homflySlice_eval_one_of_sq_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.jonesEvalKnot_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.jonesEvalKnot_neg_one_of_braid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.jonesEvalKnot_one_of_braid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.laurentEvalC_neg_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.laurentEvalC_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.laurentEvalOne_alexanderOfHOMFLY' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.laurentEvalUnit_one_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.laurentInvert_T' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.laurentInvert_alexanderOfHOMFLY' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.laurentMapRingHom_coeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_3_1_homflySlice_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_3_2_hecke_power_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_3_5_heWord4_mem_heckeKer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_3_5_heWord4_not_mem_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.odd_knotDet_of_braid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.wordExpSum_add_mod_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.wordExpSum_commWord' depends on axioms: [propext]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.wordExpSum_heWord4' depends on axioms: [propext]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_3_3_rtBraid_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_3_3_rt_ker_noncentral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_3_3_vafa' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.rfcGenAct_braid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.rfcGenAct_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.rfcGenAct_inv' depends on axioms: [propext, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.rfcGenAut_braid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.rfcGenAut_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.rfcWordAct_eq_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.rfc_endo_eq_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.rfc_id_simple_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.rtBraid_eq_of_isotopic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.rtKnot_eq_of_braid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.homCountKnot_closedBraid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.hurwitzHom_sigma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.hurwitzWord_eq_hurwitzHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_3_4_homCount_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_3_4_hurwitz_ker_noncentral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lift_artinWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.nonempty_compl_closedBraidKnotMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_3_6_pureLCS_noncentral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_3_6_vassiliev_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.pureBraidSubgroup_eq_normalClosure_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.pureLCS_le_pure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.pureLCS_normal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.redBurauHom3_sigma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.hdBasis_apply_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.hdBasis_apply_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.hd_vec_eq_sum_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.linearMap_ext_hdBasis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.stepMate_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.stepMate_adj_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.stepMate_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.stepMate_comm_loop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.stepMate_comm_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.stepMate_keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.stepMate_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.stepMate_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlCellRep_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlCellRep_sigma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlCellRep_sigma_pow_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlE_adj_of_arc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlE_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlE_braid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlE_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlE_hdBasis_of_defects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlE_hdBasis_of_not_defects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlE_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlStep_cases_mate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlStep_mate_ab' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlStep_of_mate_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tl_unit_mul' depends on axioms: [propext, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.exists_tlEWord_canon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.laurent_unit_eq_pm_T' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_5_4_tlCellRep_fullTwist_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlCellRep_fullTwist_zpow_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlEWord_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlEWord_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlEWord_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.addArc_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.addArc_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.addCap_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.addCap_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.addCap_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.addCap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.addDefect_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.addDefect_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.addDefect_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.arcMove_zero_eq' depends on axioms: [propext]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.arcMove_zero_ne' depends on axioms: [propext]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.diagTrace_E0_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.diagTrace_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.diagTrace_eq_sum_hdBasis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.diagTrace_mul_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.diagTrace_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.diagTrace_shift_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.diagTrace_shift_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.diagTrace_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.diagTrace_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.diagTrace_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.dropMate_addArc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.dropMate_arcMove' depends on axioms: [propext]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.dropMate_of_succ' depends on axioms: [propext]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.dropMate_of_zero' depends on axioms: [propext]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.exists_addArc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.exists_addCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.exists_addDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.hdLift_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.hdLift_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.mate_minDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.minDefect_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.projArc_addArc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.projArc_of_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.projArc_tlEWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.projArc_tlE_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.sum_shift_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlEWord_hdLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlE_zero_apply_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlE_zero_comm_shiftTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlE_zero_hdLift_addCap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlE_zero_one_hdLift_addCap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlL_ne_tlR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlStep_addCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlStep_addDefect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlStep_cases_arcMove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlStep_embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlStep_eq_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlStep_eq_none' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlTrace_E0_E1_shiftTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlTrace_E0_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlTrace_E0_shiftTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlTrace_E0_term' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlTrace_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlTrace_eq_sum_add_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlTrace_mul_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlTrace_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlTrace_shift_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlTrace_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlTrace_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlTrace_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.heckeGenWord_append' depends on axioms: [propext]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.heckeGenWord_cons' does not depend on any axioms
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.heckeGenWord_mul_descTLIdx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.heckeGenWord_nil' does not depend on any axioms
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.heckeGenWord_permWord_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlTInv_eq_negAinv_smul_Sinv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlTWord_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlTWord_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlTWord_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlT_braid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlT_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlT_eq_negA_smul_S' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlT_mul_tlTInv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlT_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlT_sub_tlTInv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlTrace_T0_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlTrace_shift_T' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.eval_ocneanuTrace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.burau_minors_span_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.homflyEvalTL_C' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.homflyEvalTL_T' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.homflyEvalTL_homflyBraid_eq_jones' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.jonesEvalKnot_eq_of_tlCellRep_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.laurentEvalComplex_C' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.laurentEvalComplex_T' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.laurentEvalComplex_eq_laurentEvalC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.sum_heckeWord_tlTWord_C' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlT_C_braid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlT_C_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlT_C_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tlTrace_ocneanuTrace_C' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_4_1_a_det_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_4_1_b_const_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_4_1_braid3_vol_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.not_isHyperbolic_of_braidIndex_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.altSum_burauHomR_negOne_deltaStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.altSum_burauHomR_negOne_fullTwist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidPermHom_fullTwist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.burauHomR_negOne_deltaStep_mulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.burauHomR_negOne_fullTwist_mulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.burauHomR_negOne_fullTwist_sq_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.burauHomR_negOne_fullTwist_zpow_even_mulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.burauHomR_negOne_ker_not_le_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.burauHomR_negOne_minors_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.isSingleCycle_specialUnknot4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.laurentEvalNegOne_eq_of_burauHomR_negOne_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.laurentEvalNegOne_specialUnknot4_twist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.laurentEvalUnit_negOne_burauWordMat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.wordExpSum_eq_length_of_pos' depends on axioms: [propext]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.bigelowOmega_mem_burauKer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.burauWordMat_bigelowOmega' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.lemma_6_1_burauKer_not_le_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.homflyBraid_skein' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.tendsto_dist_iterate_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.adjSwap_apply_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.adjSwap_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.alexanderOfHOMFLY_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.alexanderOfHOMFLY_one_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.alexanderPolyKnot_unknot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.alexanderPolyKnot_unknot_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.altBraid3_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.altBraid3_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.arcBoundaryCurves_mem_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.arcGraph_adj_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.arcGraph_not_adj_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.arcIsotopic_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.artinLetter_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.artinLetter_test' depends on axioms: [propext, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.artinWord_ne_id' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.artinWord_nil' depends on axioms: [propext, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.braidIndex_unknot_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.braidIndex_unknot_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.braidOf_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.braidOf_singleton_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.braidWordToMod_gen01_ne_fwd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.braidWordToMod_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.braid_normal_subgroups_volume_dichotomy_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.burauLetterMat_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.burauLetterMat_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.burauWordMat_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.burauWordMat_singleton_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.circleParam_neg_one_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.circleParam_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.closedBraidKnotMap_nil_neg_one_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.closedBraidKnotMap_nil_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.crossingStrand_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.crossingStrand_start_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.curveEncloses_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.curveGraph_adj_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.curveIsotopic_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.curveToProj_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.cuspArea_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.cuspArea_unit_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.cuspHeight_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.cuspHeight_unit_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.cuspSlopeLen_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.cuspSlopeLen_unit_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.descGens_one_ne_nil' depends on axioms: [propext]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.descGens_zero' does not depend on any axioms
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.fareyCurveMap_I' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.fareyCurveMap_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.fareyDet_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.fareyDet_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.fareySlopeRel_refl' does not depend on any axioms
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.foxStep_ne_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.foxStep_test' depends on axioms: [propext, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.foxWord_nil' depends on axioms: [propext, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.foxWord_singleton_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.fullTwist_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.fullTwist_two_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.geomInter_pos_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.gromovProd_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.hasBoundedVal_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.hasCovolume_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.hasExpSum_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.hasHypVolume_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.hasSeifertSurface_unknot_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.heckeStep_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.heckeStep_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.heckeWord_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.heckeWord_nil_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.homCountKnot_unknot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.homCountKnot_unknot_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.homflyBraid_skein_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.homflyBraid_unknot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.homflyBraid_unknot_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.homflyKnot_unknot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.homflyKnot_unknot_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.homflySliceAt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.homflySliceAt_one_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.homflySliceKnot_unknot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.homflySliceKnot_unknot_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.hypDist_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.hypDist_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.hypTrans_one_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.hypTrans_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.hypVol_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.hypVol_univ_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isBraidMonodromy_gen01_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isBraidMonodromy_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isDehnFillingOfCusp_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isEmbeddedHoroball_gauss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isEssentialArc_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isEssentialCurve_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isFareyCurve_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isGeneric3Braid_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isHypIsometry_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isHyperbolicGroup_bot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isHyperbolic_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isMinimalPMF_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isNonGeneric3Braid_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isOrientPresCircle_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isOrientPresFixInf_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isOrientedKnot_unknot_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isPeriodicMod_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isPositiveWord_nil' does not depend on any axioms
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isPreferredCusp_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isPseudoAnosov_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isPureBraid_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isReducibleMod_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isResolvedSingularKnot_one_crossing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isResolvedSingularKnot_unknot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isRootOfUnity_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isSingleCycle_fin1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isUniquelyErgodicPMF_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isVassilievOfOrder_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.isotopicFixInf_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.jonesEvalKnot_unknot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.jonesEvalKnot_unknot_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.jonesOfHOMFLY_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.jonesOfHOMFLY_one_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.kernel_principle_A_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.knotDet_unknot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.knotDet_unknot_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.laurentEvalC_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.laurentEvalC_one_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.laurentEvalNegOne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.laurentEvalNegOne_one_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.mapTorusGlue_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.markovMove_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.mem_alexanderFibre_unknot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.mem_artinRels' depends on axioms: [propext, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.mem_braidAxis_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.mem_braidRels_test' depends on axioms: [propext, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.mem_closedBraid_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.mem_invariantFibre_unknot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.mem_seifertBoundary_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.mem_strandPoints_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.modActArc_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.modActCurve_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.modActPMF_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.modInv_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.modMul_noncomm_gens' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.modMul_one_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.modOne_eq_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_curveGraph_adj_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_fareySlopeRel_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_forall_arcIsotopic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_forall_braidWordToMod_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_forall_curveEncloses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_forall_curveIsotopic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_forall_curveToProj_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_forall_eq_modOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_forall_geomInter_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_forall_gromovProd_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_forall_isFareyCurve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_forall_isMinimalPMF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_forall_isPeriodicMod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_forall_isReducibleMod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_forall_isUniquelyErgodicPMF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_forall_mem_arcBoundaryCurves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_forall_modActArc_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_forall_modActCurve_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_forall_modActPMF_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_forall_modInv_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_forall_modMul_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_forall_stableTransLen_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_forall_topEquivPMF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_hasBoundedVal_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_hasCovolume_bot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_hasExpSum_one_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_hasHypVolume_punit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_hasSeifertSurface_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_isBraidMonodromy_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_isDehnFillingOfCusp_bot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_isEmbeddedHoroball_bot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_isEssentialArc_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_isEssentialCurve_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_isGeneric3Braid_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_isHypIsometry_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_isHyperbolicGroup_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_isHyperbolic_punit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_isNonGeneric3Braid_fig8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_isOrientPresCircle_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_isOrientPresFixInf_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_isOrientedKnot_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_isPositiveWord_neg' depends on axioms: [propext]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_isPreferredCusp_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_isPseudoAnosov_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_isPureBraid_sigma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_isResolvedSingularKnot_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_isRootOfUnity_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_isSingleCycle_fin2_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_isVassilievOfOrder_indicator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_isotopicFixInf_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_mapTorusGlue_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_markovMove_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_mem_alexanderFibre_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_mem_artinRels_nil' depends on axioms: [propext, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_mem_braidAxis_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_mem_braidRels_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_mem_closedBraid_axis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_mem_crossingBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_mem_invariantFibre_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_mem_seifertBoundary_zero_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_mem_strandPoints_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_orientedAmbientIsotopic_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_projFuncRel_zero_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_sameInvariant_trefoil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.not_seifertGlue_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.ocneanuTrace_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.ocneanuTrace_one_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.orientedAmbientIsotopic_refl_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.positive_braid_witnesses_C_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.projFuncRel_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.rfcGenAct_id_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.rfcGenAct_self_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.rfcQtr_unit_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.rfcQtr_unit_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.rfcScalar_unit_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.rfcScalar_unit_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.rfcTensorPow_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.rfcTensorPow_zero_ne_zeroObj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.rfcWordAct_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.rfcWordAct_nil_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.rtBraid_nil_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.rtBraid_nil_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.rtKnot_unknot_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.rtKnot_unknot_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.sameInvariant_refl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.seifertGenus_unknot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.seifertGenus_unknot_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.seifertGlue_one_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.sharp_volume_dichotomy_B_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.sigma_braid_rel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.sigma_ne_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.sl2ActFarey_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.sl2ActFarey_rot_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.stableTransLen_id' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.stepPos_ne_self' depends on axioms: [propext, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.stepPos_swap' depends on axioms: [propext, Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.strandAt_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.strandAt_nil_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.toS3_ne_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.toS3_zero_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.topEquivPMF_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.torusBraid2_one' does not depend on any axioms
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.torusBraid2_one_ne_nil' does not depend on any axioms
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.torusToSphere4_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.torusToSphere4_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.unitCirclePoint_half_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.unitCirclePoint_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.unknot_neg_one_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.unknot_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.unknottingNumber_unknot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.unknottingNumber_unknot_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.vOct_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.vOct_pos_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.vol_punit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.vol_punit_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.whole_alexander_dichotomy_D_knot_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.whole_alexander_dichotomy_D_witness' does not depend on any axioms
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.wordExpSum_nil' depends on axioms: [propext]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.wordExpSum_singleton_ne_zero' depends on axioms: [propext]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.wordLength_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.wordLength_sigma_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.wordPerm_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.wordPerm_singleton_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.zeroProjFunc_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.zeroProjFunc_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.zero_mem_crossingBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

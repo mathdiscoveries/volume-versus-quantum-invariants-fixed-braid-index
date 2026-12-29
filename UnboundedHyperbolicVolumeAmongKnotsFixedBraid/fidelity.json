@@ -1,0 +1,872 @@
+{
+  "schema_version": 2,
+  "discipline": "pure-math",
+  "sources_sha256": "6db8ef719f67c61abfeb54c2d57097c3fc406b4690dcbf2969cd8da15ced8301",
+  "scope": {
+    "axiom_reports": 774,
+    "specification_definitions": 237,
+    "compared_theorems": 5,
+    "supporting": 769,
+    "note": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid/Verify.lean runs #print axioms on 774 declarations: the 5 library theorems that prove the statements compared in Challenge.lean and 769 other theorems and lemmas. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "claim_id": "C1",
+      "informal_statement": "Let n≥3 and let N_1,...,N_r be normal subgroups of the braid group B_n, none contained in the centre. For every β∈B_n there are constants c,C>0 and k_0, and pure braids h_k∈N_1∩...∩N_r of exponent sum 0 and word length at most Ck, such that for every k≥k_0 and every integer m the closure of h_k β Δ^(2m) is hyperbolic with volume at least ck. The constants do not depend on m.",
+      "lean_theorem": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.kernel_principle_A",
+      "lean_statement_sha256": "86985fe5ac07e4a3e376fac08e14c9558ffc4e637748c0bcd2d22feccd8951fa",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "For any n ≥ 3 and any β, all finite normal families are allowed, including r = 0. The same sequence and positive constants precede every twist and spelling. Purity, membership, exponent zero and length hold for all k. The eventual volume estimate includes links. Lean proves this claim only under the published hypotheses MostowPrasadRigidity, BirmanBraidMappingClass, BraidGroupCenter, BraidAxisDehnFilling, ThurstonPMFCompactHausdorff, ThurstonCurveEmbeddingPMF, NielsenThurstonDynamics, PseudoAnosovUniqueErgodicity, DehnTwistConvergence, ThurstonPennerPseudoAnosov, FarbMargalitCurveFaithful, FourPuncturedSphereSlopes, FourPuncturedSpherePSL2, MasurMinskyHyperbolic, MasurMinskyPositiveTranslation, KlarreichBoundary, BridsonHaefligerQuasiGeodesic, ArcGraphConnected, ThurstonMappingTorusHyperbolic, FuterSchleimerCuspHeight and FKPLongDehnFilling.",
+      "nonvacuous_witness": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.kernel_principle_A_witness"
+    },
+    {
+      "id": "C2",
+      "claim_id": "C2",
+      "informal_statement": "For every integer b≥1 the following are equivalent: (i) every fibre of I on knots of braid index ≤b has bounded hyperbolic volume; (ii) the fibre of the unknot has bounded hyperbolic volume; (iii) b≤2, or b=3 and q²=−1 for some q∈Q. [Theorem context: Let Q be a finite set of roots of unity without 1 and -1, v ≥ 0 an integer, R a finite family of pairs of a ribbon fusion category over C and a simple object, F a finite family of finite groups, and an integer b ≥ 1. Let I be the joint invariant of the HOMFLY slices at Q, the rational Vassiliev invariants of order at most v, the Reshetikhin–Turaev invariants for R and the homomorphism counts for F. These are equivalent: every fibre of I on knots of braid index at most b has bounded hyperbolic volume; the fibre of the unknot has; b ≤ 2, or b = 3 and q^2 = -1 for some q in Q. If b = 3 and some q in Q has q^2 = -1, every hyperbolic knot K of braid index 3 has vol(K) < (153/10)·log(det(K) + 2). If b ≥ 3 and no q in Q has q^2 = -1, every nonempty fibre is unbounded. If b ≥ 4 and some q in Q has q^2 = -1, the fibre of every knot of braid index at most 4 is unbounded. Assumes 30 theorems from the literature.]",
+      "lean_theorem": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.sharp_volume_dichotomy_B",
+      "lean_statement_sha256": "c0b6dfbce9574c7d90814c264789b9196fd9a8a866b0142076c243ca05264b25",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "The first two biconditionals share the unknot fibre and give exactly the three-way equivalence. The bound may vary with J. SameInvariant compares the whole slices and every required rational, ribbon and finite-group invariant. Empty families and v = 0 are allowed. Lean proves this claim only under the published hypotheses MostowPrasadRigidity, BirmanBraidMappingClass, BraidGroupCenter, BraidAxisDehnFilling, ThurstonPMFCompactHausdorff, ThurstonCurveEmbeddingPMF, NielsenThurstonDynamics, PseudoAnosovUniqueErgodicity, DehnTwistConvergence, ThurstonPennerPseudoAnosov, FarbMargalitCurveFaithful, FourPuncturedSphereSlopes, FourPuncturedSpherePSL2, MasurMinskyHyperbolic, MasurMinskyPositiveTranslation, KlarreichBoundary, BridsonHaefligerQuasiGeodesic, ArcGraphConnected, ThurstonMappingTorusHyperbolic, FuterSchleimerCuspHeight, FKPLongDehnFilling, FKPThreeBraidNormalForm, FKPThreeBraidHyperbolic, FKPThreeBraidVolume, TorusKnot2NonHyperbolic, ArtinBraidGroupPresentation, ArtinBraidClosureInvariance, MarkovBraidStabilization, HOMFLYIsotopyInvariance and MarkovTheorem.",
+      "nonvacuous_witness": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.sharp_volume_dichotomy_B_witness"
+    },
+    {
+      "id": "C3",
+      "claim_id": "C3",
+      "informal_statement": "In the case b=3 with q²=−1, every hyperbolic knot K of braid index 3 satisfies vol(K)<15.3·log(det(K)+2). [Theorem context: Let Q be a finite set of roots of unity without 1 and -1, v ≥ 0 an integer, R a finite family of pairs of a ribbon fusion category over C and a simple object, F a finite family of finite groups, and an integer b ≥ 1. Let I be the joint invariant of the HOMFLY slices at Q, the rational Vassiliev invariants of order at most v, the Reshetikhin–Turaev invariants for R and the homomorphism counts for F. These are equivalent: every fibre of I on knots of braid index at most b has bounded hyperbolic volume; the fibre of the unknot has; b ≤ 2, or b = 3 and q^2 = -1 for some q in Q. If b = 3 and some q in Q has q^2 = -1, every hyperbolic knot K of braid index 3 has vol(K) < (153/10)·log(det(K) + 2). If b ≥ 3 and no q in Q has q^2 = -1, every nonempty fibre is unbounded. If b ≥ 4 and some q in Q has q^2 = -1, the fibre of every knot of braid index at most 4 is unbounded. Assumes 30 theorems from the literature.]",
+      "lean_theorem": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.sharp_volume_dichotomy_B",
+      "lean_statement_sha256": "c0b6dfbce9574c7d90814c264789b9196fd9a8a866b0142076c243ca05264b25",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "The third conjunct assumes b = 3 and a square root of −1 in Q. It gives a strict upper bound with the exact real factor 153/10 and natural logarithm for every hyperbolic knot of exact index three. No fibre membership is imposed. Lean proves this claim only under the published hypotheses MostowPrasadRigidity, BirmanBraidMappingClass, BraidGroupCenter, BraidAxisDehnFilling, ThurstonPMFCompactHausdorff, ThurstonCurveEmbeddingPMF, NielsenThurstonDynamics, PseudoAnosovUniqueErgodicity, DehnTwistConvergence, ThurstonPennerPseudoAnosov, FarbMargalitCurveFaithful, FourPuncturedSphereSlopes, FourPuncturedSpherePSL2, MasurMinskyHyperbolic, MasurMinskyPositiveTranslation, KlarreichBoundary, BridsonHaefligerQuasiGeodesic, ArcGraphConnected, ThurstonMappingTorusHyperbolic, FuterSchleimerCuspHeight, FKPLongDehnFilling, FKPThreeBraidNormalForm, FKPThreeBraidHyperbolic, FKPThreeBraidVolume, TorusKnot2NonHyperbolic, ArtinBraidGroupPresentation, ArtinBraidClosureInvariance, MarkovBraidStabilization, HOMFLYIsotopyInvariance and MarkovTheorem.",
+      "nonvacuous_witness": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.sharp_volume_dichotomy_B_witness"
+    },
+    {
+      "id": "C4",
+      "claim_id": "C4",
+      "informal_statement": "If no q∈Q has q²=−1 and b≥3, then every nonempty fibre is unbounded. [Theorem context: Let Q be a finite set of roots of unity without 1 and -1, v ≥ 0 an integer, R a finite family of pairs of a ribbon fusion category over C and a simple object, F a finite family of finite groups, and an integer b ≥ 1. Let I be the joint invariant of the HOMFLY slices at Q, the rational Vassiliev invariants of order at most v, the Reshetikhin–Turaev invariants for R and the homomorphism counts for F. These are equivalent: every fibre of I on knots of braid index at most b has bounded hyperbolic volume; the fibre of the unknot has; b ≤ 2, or b = 3 and q^2 = -1 for some q in Q. If b = 3 and some q in Q has q^2 = -1, every hyperbolic knot K of braid index 3 has vol(K) < (153/10)·log(det(K) + 2). If b ≥ 3 and no q in Q has q^2 = -1, every nonempty fibre is unbounded. If b ≥ 4 and some q in Q has q^2 = -1, the fibre of every knot of braid index at most 4 is unbounded. Assumes 30 theorems from the literature.]",
+      "lean_theorem": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.sharp_volume_dichotomy_B",
+      "lean_statement_sha256": "c0b6dfbce9574c7d90814c264789b9196fd9a8a866b0142076c243ca05264b25",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "The fourth conjunct uses universal exclusion of the exceptional square, also true for empty Q. At b ≥ 3 any member of a nonempty fibre can be its centre. Negating the bound gives hyperbolic members above each proposed real bound. Lean proves this claim only under the published hypotheses MostowPrasadRigidity, BirmanBraidMappingClass, BraidGroupCenter, BraidAxisDehnFilling, ThurstonPMFCompactHausdorff, ThurstonCurveEmbeddingPMF, NielsenThurstonDynamics, PseudoAnosovUniqueErgodicity, DehnTwistConvergence, ThurstonPennerPseudoAnosov, FarbMargalitCurveFaithful, FourPuncturedSphereSlopes, FourPuncturedSpherePSL2, MasurMinskyHyperbolic, MasurMinskyPositiveTranslation, KlarreichBoundary, BridsonHaefligerQuasiGeodesic, ArcGraphConnected, ThurstonMappingTorusHyperbolic, FuterSchleimerCuspHeight, FKPLongDehnFilling, FKPThreeBraidNormalForm, FKPThreeBraidHyperbolic, FKPThreeBraidVolume, TorusKnot2NonHyperbolic, ArtinBraidGroupPresentation, ArtinBraidClosureInvariance, MarkovBraidStabilization, HOMFLYIsotopyInvariance and MarkovTheorem.",
+      "nonvacuous_witness": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.sharp_volume_dichotomy_B_witness"
+    },
+    {
+      "id": "C5",
+      "claim_id": "C5",
+      "informal_statement": "If some q∈Q has q²=−1 and b≥4, then the fibre of every knot of braid index ≤4 is unbounded. [Theorem context: Let Q be a finite set of roots of unity without 1 and -1, v ≥ 0 an integer, R a finite family of pairs of a ribbon fusion category over C and a simple object, F a finite family of finite groups, and an integer b ≥ 1. Let I be the joint invariant of the HOMFLY slices at Q, the rational Vassiliev invariants of order at most v, the Reshetikhin–Turaev invariants for R and the homomorphism counts for F. These are equivalent: every fibre of I on knots of braid index at most b has bounded hyperbolic volume; the fibre of the unknot has; b ≤ 2, or b = 3 and q^2 = -1 for some q in Q. If b = 3 and some q in Q has q^2 = -1, every hyperbolic knot K of braid index 3 has vol(K) < (153/10)·log(det(K) + 2). If b ≥ 3 and no q in Q has q^2 = -1, every nonempty fibre is unbounded. If b ≥ 4 and some q in Q has q^2 = -1, the fibre of every knot of braid index at most 4 is unbounded. Assumes 30 theorems from the literature.]",
+      "lean_theorem": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.sharp_volume_dichotomy_B",
+      "lean_statement_sha256": "c0b6dfbce9574c7d90814c264789b9196fd9a8a866b0142076c243ca05264b25",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "The fifth conjunct keeps the two cutoffs distinct. With an exceptional root and b ≥ 4 the reference knot has index at most four and the other fibre members may have index up to b. Lean proves this claim only under the published hypotheses MostowPrasadRigidity, BirmanBraidMappingClass, BraidGroupCenter, BraidAxisDehnFilling, ThurstonPMFCompactHausdorff, ThurstonCurveEmbeddingPMF, NielsenThurstonDynamics, PseudoAnosovUniqueErgodicity, DehnTwistConvergence, ThurstonPennerPseudoAnosov, FarbMargalitCurveFaithful, FourPuncturedSphereSlopes, FourPuncturedSpherePSL2, MasurMinskyHyperbolic, MasurMinskyPositiveTranslation, KlarreichBoundary, BridsonHaefligerQuasiGeodesic, ArcGraphConnected, ThurstonMappingTorusHyperbolic, FuterSchleimerCuspHeight, FKPLongDehnFilling, FKPThreeBraidNormalForm, FKPThreeBraidHyperbolic, FKPThreeBraidVolume, TorusKnot2NonHyperbolic, ArtinBraidGroupPresentation, ArtinBraidClosureInvariance, MarkovBraidStabilization, HOMFLYIsotopyInvariance and MarkovTheorem.",
+      "nonvacuous_witness": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.sharp_volume_dichotomy_B_witness"
+    },
+    {
+      "id": "C6",
+      "claim_id": "C6",
+      "informal_statement": "Let S be a finite set of roots of unity, J a knot, and an integer n≥max{3,b(J)}. Assume that −1∉S, or that n≥5 is odd, or that n=4 and J is the unknot. Then there are c>0 and hyperbolic knots K_j, closures of positive braids and of braid index exactly n, with V_{K_j}(z)=V_J(z) for all z∈S, u(K_j)=g(K_j)→∞ and vol(K_j)≥c·g(K_j).",
+      "lean_theorem": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.positive_braid_witnesses_C",
+      "lean_statement_sha256": "ec3cb135089c168489a36bc3303337fadeba8d698e2f1aac53b5c7dc0549b78b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "required",
+      "justification": "All three alternatives, including oriented isotopy to the unknot in the four-strand alternative, are present. One c and one sequence work at every root simultaneously. Positive presentation and exact index n are separate assertions. Pointwise equality u = g and convergence of genus to infinity give both divergences, with volume at least c times genus. Lean proves this claim only under the published hypotheses MostowPrasadRigidity, BirmanBraidMappingClass, BraidGroupCenter, BraidAxisDehnFilling, ThurstonPMFCompactHausdorff, ThurstonCurveEmbeddingPMF, NielsenThurstonDynamics, PseudoAnosovUniqueErgodicity, DehnTwistConvergence, ThurstonPennerPseudoAnosov, FarbMargalitCurveFaithful, FourPuncturedSphereSlopes, FourPuncturedSpherePSL2, MasurMinskyHyperbolic, MasurMinskyPositiveTranslation, KlarreichBoundary, BridsonHaefligerQuasiGeodesic, ArcGraphConnected, ThurstonMappingTorusHyperbolic, FuterSchleimerCuspHeight, FKPLongDehnFilling, ArtinBraidClosureInvariance, MarkovBraidStabilization, HOMFLYIsotopyInvariance, StallingsPositiveBraidGenus, KegelPositiveBraidUnknotting and FranksWilliamsBraidIndex.",
+      "nonvacuous_witness": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.Sanity.positive_braid_witnesses_C_witness"
+    },
+    {
+      "id": "C7",
+      "claim_id": "C7",
+      "informal_statement": "On knots of braid index ≤b, every fibre of the full Alexander polynomial has bounded volume if b≤3. [Theorem context: Consider the fibres of the full Alexander polynomial on oriented knots of braid index at most b, for a natural number b. If b ≤ 3, every fibre has bounded hyperbolic volume. If b ≥ 5, every nonempty fibre is unbounded. If b = 4 and some nonempty fibre has bounded volume, the unreduced Burau representation of B_4 is faithful. Assumes 28 theorems from the literature.]",
+      "lean_theorem": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.whole_alexander_dichotomy_D",
+      "lean_statement_sha256": "d505560d32bcef1bf5680a5a83c90163785ca0bbb58425ca165b5d4a091e6431",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "inapplicable",
+      "justification": "The first clause bounds the hyperbolic members for every represented fibre at b ≤ 3. Equality is of the full normalized Laurent polynomial. Empty fibres are bounded and b = 0 has no eligible knot. Lean proves this claim only under the published hypotheses MostowPrasadRigidity, BirmanBraidMappingClass, BraidGroupCenter, BraidAxisDehnFilling, ThurstonPMFCompactHausdorff, ThurstonCurveEmbeddingPMF, NielsenThurstonDynamics, PseudoAnosovUniqueErgodicity, DehnTwistConvergence, ThurstonPennerPseudoAnosov, FarbMargalitCurveFaithful, FourPuncturedSphereSlopes, FourPuncturedSpherePSL2, MasurMinskyHyperbolic, MasurMinskyPositiveTranslation, KlarreichBoundary, BridsonHaefligerQuasiGeodesic, ArcGraphConnected, ThurstonMappingTorusHyperbolic, FuterSchleimerCuspHeight, FKPLongDehnFilling, FKPThreeBraidNormalForm, FKPThreeBraidHyperbolic, FKPThreeBraidVolume, TorusKnot2NonHyperbolic, ArtinBraidClosureInvariance, MarkovBraidStabilization and HOMFLYIsotopyInvariance."
+    },
+    {
+      "id": "C8",
+      "claim_id": "C8",
+      "informal_statement": "Every nonempty fibre has unbounded volume if b≥5. [Theorem context: Consider the fibres of the full Alexander polynomial on oriented knots of braid index at most b, for a natural number b. If b ≤ 3, every fibre has bounded hyperbolic volume. If b ≥ 5, every nonempty fibre is unbounded. If b = 4 and some nonempty fibre has bounded volume, the unreduced Burau representation of B_4 is faithful. Assumes 28 theorems from the literature.]",
+      "lean_theorem": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.whole_alexander_dichotomy_D",
+      "lean_statement_sha256": "d505560d32bcef1bf5680a5a83c90163785ca0bbb58425ca165b5d4a091e6431",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "inapplicable",
+      "justification": "At every b ≥ 5 the second clause negates boundedness for all eligible J, with no lower cutoff on their index. Each nonempty Alexander fibre is represented by any of its members. Lean proves this claim only under the published hypotheses MostowPrasadRigidity, BirmanBraidMappingClass, BraidGroupCenter, BraidAxisDehnFilling, ThurstonPMFCompactHausdorff, ThurstonCurveEmbeddingPMF, NielsenThurstonDynamics, PseudoAnosovUniqueErgodicity, DehnTwistConvergence, ThurstonPennerPseudoAnosov, FarbMargalitCurveFaithful, FourPuncturedSphereSlopes, FourPuncturedSpherePSL2, MasurMinskyHyperbolic, MasurMinskyPositiveTranslation, KlarreichBoundary, BridsonHaefligerQuasiGeodesic, ArcGraphConnected, ThurstonMappingTorusHyperbolic, FuterSchleimerCuspHeight, FKPLongDehnFilling, FKPThreeBraidNormalForm, FKPThreeBraidHyperbolic, FKPThreeBraidVolume, TorusKnot2NonHyperbolic, ArtinBraidClosureInvariance, MarkovBraidStabilization and HOMFLYIsotopyInvariance."
+    },
+    {
+      "id": "C9",
+      "claim_id": "C9",
+      "informal_statement": "If b=4 and even one nonempty fibre has bounded volume, then the Burau representation of B_4 is faithful. [Theorem context: Consider the fibres of the full Alexander polynomial on oriented knots of braid index at most b, for a natural number b. If b ≤ 3, every fibre has bounded hyperbolic volume. If b ≥ 5, every nonempty fibre is unbounded. If b = 4 and some nonempty fibre has bounded volume, the unreduced Burau representation of B_4 is faithful. Assumes 28 theorems from the literature.]",
+      "lean_theorem": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.whole_alexander_dichotomy_D",
+      "lean_statement_sha256": "d505560d32bcef1bf5680a5a83c90163785ca0bbb58425ca165b5d4a091e6431",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "inapplicable",
+      "justification": "At b = 4 one bounded fibre centred at an eligible J suffices. That fibre contains J. By braidOf_surjective and burauHom_braidOf the word-matrix identity test is exactly triviality of the unreduced kernel, equivalent to faithfulness. The implication does not settle its antecedent. Lean proves this claim only under the published hypotheses MostowPrasadRigidity, BirmanBraidMappingClass, BraidGroupCenter, BraidAxisDehnFilling, ThurstonPMFCompactHausdorff, ThurstonCurveEmbeddingPMF, NielsenThurstonDynamics, PseudoAnosovUniqueErgodicity, DehnTwistConvergence, ThurstonPennerPseudoAnosov, FarbMargalitCurveFaithful, FourPuncturedSphereSlopes, FourPuncturedSpherePSL2, MasurMinskyHyperbolic, MasurMinskyPositiveTranslation, KlarreichBoundary, BridsonHaefligerQuasiGeodesic, ArcGraphConnected, ThurstonMappingTorusHyperbolic, FuterSchleimerCuspHeight, FKPLongDehnFilling, FKPThreeBraidNormalForm, FKPThreeBraidHyperbolic, FKPThreeBraidVolume, TorusKnot2NonHyperbolic, ArtinBraidClosureInvariance, MarkovBraidStabilization and HOMFLYIsotopyInvariance."
+    },
+    {
+      "id": "C10",
+      "claim_id": "C10",
+      "informal_statement": "This is not a sentence of the target. It says that C1 to C9 hold together, given the 33 published theorems.",
+      "lean_theorem": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braid_normal_subgroups_volume_dichotomy",
+      "lean_statement_sha256": "7d3fac06d2d511c74003ff783edfc6874f9b41310daa06918daeda138ee928c4",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "witness_coverage": "inapplicable",
+      "justification": "The combined conclusion conjoins A through D with independent quantifiers and the common definition of bounded hyperbolic volume. Its assumptions are the union of the four premise lists. This packages the nine assertions without strengthening any of them. Lean proves this claim only under the published hypotheses MostowPrasadRigidity, BirmanBraidMappingClass, BraidGroupCenter, BraidAxisDehnFilling, ThurstonPMFCompactHausdorff, ThurstonCurveEmbeddingPMF, NielsenThurstonDynamics, PseudoAnosovUniqueErgodicity, DehnTwistConvergence, ThurstonPennerPseudoAnosov, FarbMargalitCurveFaithful, FourPuncturedSphereSlopes, FourPuncturedSpherePSL2, MasurMinskyHyperbolic, MasurMinskyPositiveTranslation, KlarreichBoundary, BridsonHaefligerQuasiGeodesic, ArcGraphConnected, ThurstonMappingTorusHyperbolic, FuterSchleimerCuspHeight, FKPLongDehnFilling, FKPThreeBraidNormalForm, FKPThreeBraidHyperbolic, FKPThreeBraidVolume, TorusKnot2NonHyperbolic, ArtinBraidGroupPresentation, ArtinBraidClosureInvariance, MarkovBraidStabilization, HOMFLYIsotopyInvariance, MarkovTheorem, StallingsPositiveBraidGenus, KegelPositiveBraidUnknotting and FranksWilliamsBraidIndex."
+    }
+  ],
+  "cited_hypotheses": [
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ArcGraphConnected",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ArtinBraidClosureInvariance",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ArtinBraidGroupPresentation",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BirmanBraidMappingClass",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BraidAxisDehnFilling",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BraidGroupCenter",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BridsonHaefligerQuasiGeodesic",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.DehnTwistConvergence",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPLongDehnFilling",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPThreeBraidHyperbolic",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPThreeBraidNormalForm",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPThreeBraidVolume",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FarbMargalitCurveFaithful",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FourPuncturedSpherePSL2",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FourPuncturedSphereSlopes",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FranksWilliamsBraidIndex",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FuterSchleimerCuspHeight",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.HOMFLYIsotopyInvariance",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.KegelPositiveBraidUnknotting",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.KlarreichBoundary",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MarkovBraidStabilization",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MarkovTheorem",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MasurMinskyHyperbolic",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MasurMinskyPositiveTranslation",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MostowPrasadRigidity",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.NielsenThurstonDynamics",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.PseudoAnosovUniqueErgodicity",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.StallingsPositiveBraidGenus",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonCurveEmbeddingPMF",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonMappingTorusHyperbolic",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonPMFCompactHausdorff",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonPennerPseudoAnosov",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.TorusKnot2NonHyperbolic"
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BirmanBraidMappingClass",
+      "kind": "nat_truncating_sub",
+      "justification": "The monodromy hypothesis starts at n ≥ 3, so the alphabet has exactly n−1 adjacent generator positions."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BraidGroup",
+      "kind": "nat_truncating_sub",
+      "justification": "The Artin presentation uses Fin (n−1). At n = 0 or 1 this is empty, giving the expected trivial group."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BraidGroupCenter",
+      "kind": "nat_truncating_sub",
+      "justification": "The centre formula concerns n ≥ 3 exclusively. The full twist uses all n−1 generators there."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BraidWord",
+      "kind": "nat_truncating_sub",
+      "justification": "A word is a list over Fin (n−1) with signs. For zero or one strand the only list is empty."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BridsonHaefligerQuasiGeodesic",
+      "kind": "nat_truncating_sub",
+      "justification": "The displayed subtraction of δ is real. The ray parameter difference also casts the indices to reals before subtraction."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPLongDehnFilling",
+      "kind": "division_operator",
+      "justification": "The bound 2π < ℓ makes the denominator positive and the base of the real power positive. Its exponent is real 3/2."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPLongDehnFilling",
+      "kind": "nat_truncating_sub",
+      "justification": "The scan hits 1 minus a squared real ratio. There is no truncation in that difference."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FranksWilliamsBraidIndex",
+      "kind": "nat_truncating_sub",
+      "justification": "The strand count occurs in the word alphabet. A single cycle forces n ≥ 1 and the one-strand alphabet is correctly empty."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FuterSchleimerCuspHeight",
+      "kind": "division_operator",
+      "justification": "Both divisors are positive multiples of the fourth power of a number at least two, by n ≥ 3."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FuterSchleimerCuspHeight",
+      "kind": "nat_truncating_sub",
+      "justification": "The Euler characteristic factor takes n−1 in naturals under n ≥ 3 and then casts to reals."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.IsGeneric3Braid",
+      "kind": "nat_truncating_sub",
+      "justification": "The generic normal form lives on three strands, so both generator indices exist. The syllable count and exponents have separate positive lower bounds."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.IsNonGeneric3Braid",
+      "kind": "nat_truncating_sub",
+      "justification": "The two generators in the nongeneric forms are indexed by Fin (3−1). The central and single-generator powers are signed integers."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.IsPositiveWord",
+      "kind": "nat_truncating_sub",
+      "justification": "The test quantifies over letters actually present. It correctly accepts the empty word when the alphabet is empty."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MarkovBraidStabilization",
+      "kind": "nat_truncating_sub",
+      "justification": "Positive stabilization assumes n ≥ 1. Index n−1 is the last crossing on n+1 strands, including index zero when n = 1."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MarkovMove",
+      "kind": "nat_truncating_sub",
+      "justification": "Only the stabilization clause adds the new letter. Its explicit n ≥ 1 premise makes n−1 exact for either sign."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MasurMinskyHyperbolic",
+      "kind": "nat_truncating_sub",
+      "justification": "The four-point inequality subtracts a real δ from a real minimum of Gromov products."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MostowPrasadRigidity",
+      "kind": "division_operator",
+      "justification": "The inverse in conjugation is the inverse of a permutation of H3. Every permutation is invertible."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.StallingsPositiveBraidGenus",
+      "kind": "nat_truncating_sub",
+      "justification": "The exponent-free genus formula is additive, 2g+n = length+1. Subtraction occurs in the alphabet size, with a single cycle forcing n ≥ 1."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.adjSwap",
+      "kind": "nat_truncating_sub",
+      "justification": "An index below n−1 makes both i and i+1 valid in Fin n. The type supplies both bounds."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.alexanderOfHOMFLY",
+      "kind": "division_operator",
+      "justification": "Integer division by two is exact in the retained branch because k is even and nonnegative."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.alexanderOfHOMFLY",
+      "kind": "modulo_operator",
+      "justification": "The integer remainder zero detects even z exponents. The separate lower bound excludes negative even exponents and homflyBraid_z_support justifies this on knots."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.alexanderOfHOMFLY",
+      "kind": "nat_truncating_sub",
+      "justification": "The quotient converted by Int.toNat is already nonnegative. Single-cycle support gives precisely the needed range."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.altBraid3",
+      "kind": "division_operator",
+      "justification": "The inverse is taken in the braid group to produce the negative block of each syllable."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.altBraid3",
+      "kind": "nat_truncating_sub",
+      "justification": "The alternating blocks use exactly the two legal positions of the three-strand alphabet."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.artinLetter",
+      "kind": "division_operator",
+      "justification": "The two inverse symbols in the signed substitutions are free-group inverses, defined on every word."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.artinLetter",
+      "kind": "nat_truncating_sub",
+      "justification": "The letter index gives proofs for both adjacent free generators to lie in Fin n."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.artinRels",
+      "kind": "division_operator",
+      "justification": "Multiplication by the inverse of the free generator encodes the fixed-generator relation in a group."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.artinWord",
+      "kind": "nat_truncating_sub",
+      "justification": "The composed substitutions inherit the signed alphabet. With fewer than two strands the empty fold is the identity endomorphism."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidIndex",
+      "kind": "junk_value_api",
+      "justification": "IsOrientedKnot supplies a presentation. Each candidate has at least one strand, so the natural infimum is an attained positive minimum for knots."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidOf",
+      "kind": "division_operator",
+      "justification": "A negative letter evaluates to the group inverse of the generator, which always exists."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidOf",
+      "kind": "nat_truncating_sub",
+      "justification": "The list of factors uses only valid adjacent indices. With no positions its product is the identity."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidRels",
+      "kind": "division_operator",
+      "justification": "The relators multiply one side by the free-group inverse of the other side."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidRels",
+      "kind": "nat_truncating_sub",
+      "justification": "Both adjacent and distant relations quantify over actual generator indices below n−1. Empty alphabets give no relations."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidWordToMod",
+      "kind": "junk_value_api",
+      "justification": "The fallback is the identity class. BirmanBraidMappingClass supplies extensions, equality on spellings and the product law at n ≥ 3."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braid_normal_subgroups_volume_dichotomy",
+      "kind": "division_operator",
+      "justification": "The numerical volume coefficient in the second clause is the exact real quotient 153/10 with positive denominator."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braid_normal_subgroups_volume_dichotomy",
+      "kind": "junk_value_api",
+      "justification": "The second clause applies Real.log to a natural absolute value cast to the reals and increased by two, hence to a strictly positive argument."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braid_normal_subgroups_volume_dichotomy",
+      "kind": "nat_truncating_sub",
+      "justification": "The first clause uses n ≥ 3 and the fourth uses a four-strand word for its kernel test. Both alphabets have their intended sizes."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.burauLetterMat",
+      "kind": "nat_truncating_sub",
+      "justification": "An element of Fin (n−1) bounds both indices in the two-by-two block. Subtraction inside matrix coefficients is in the Laurent ring."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.burauWordMat",
+      "kind": "nat_truncating_sub",
+      "justification": "With no possible letter the matrix product is the identity. Otherwise each adjacent block fits in the matrix by the letter bound."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.circleParam",
+      "kind": "division_operator",
+      "justification": "Both branches divide the adjusted argument by 2π, strictly positive, yielding a parameter in [0,1)."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.closedBraidKnotMap",
+      "kind": "division_operator",
+      "justification": "The starting strand uses a power of the inverse permutation, which is a total bijection."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.closedBraidKnotMap",
+      "kind": "nat_truncating_sub",
+      "justification": "The fractional turn subtracts a cast floor in the reals. The zero-strand fallback is excluded for single-cycle words."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.crossingStrand",
+      "kind": "division_operator",
+      "justification": "The two complex coefficients are the signed halves of one, with constant nonzero denominator two."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.cuspArea",
+      "kind": "division_operator",
+      "justification": "The formula permits arbitrary h. IsEmbeddedHoroball requires h > 0 for the area estimates, hence h² > 0."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.cuspHeight",
+      "kind": "division_operator",
+      "justification": "The denominator is the length of the longitude. The embedded horoball conditions give h > 0 and ω₁ ≠ 0, making that length positive in use."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.cuspSlopeLen",
+      "kind": "division_operator",
+      "justification": "Division by h is total. The embedded cusp hypotheses ensure strictly positive h in the slope comparisons."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.fareyCurveMap",
+      "kind": "modulo_operator",
+      "justification": "Parity of the second integer coordinate picks the shifted factor even for negative slopes. Primitivity makes the other coordinate odd if the second is even."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.fareyDet",
+      "kind": "junk_value_api",
+      "justification": "Representatives of both quotients exist. Changing sign preserves the absolute determinant as in fareyDet_mk."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.fareyDet",
+      "kind": "nat_truncating_sub",
+      "justification": "The determinant difference is in ℤ before natAbs, so negative determinants contribute their magnitude."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.foxStep",
+      "kind": "nat_truncating_sub",
+      "justification": "The letter bound protects both adjacent positions. The colour differences are in an additive group."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.foxWord",
+      "kind": "nat_truncating_sub",
+      "justification": "The colour fold inherits valid letter indices and is the identity on an empty word. No conclusion requires a general colouring theorem."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.fullTwist",
+      "kind": "nat_truncating_sub",
+      "justification": "The increasing product has n−1 letters for positive n. At n = 0 the empty product is raised to zero, giving the identity."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.geomInter",
+      "kind": "junk_value_api",
+      "justification": "The minimum ranges over finite intersections explicitly. Empty candidate sets would yield zero. Finite-position representatives rely on surface topology in general, with the Farey premise or explicit representatives supplying the bounds used here."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.gromovProd",
+      "kind": "division_operator",
+      "justification": "Distances are cast before subtraction and the resulting real numerator is divided by the positive constant two."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.heckeStep",
+      "kind": "nat_truncating_sub",
+      "justification": "The Fin bound gives two distinct adjacent indices. The inverse-letter correction subtracts in the Laurent ring."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.heckeWord",
+      "kind": "nat_truncating_sub",
+      "justification": "The left fold processes well-indexed letters. The identity action of the empty word also covers the empty alphabet."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.homCountKnot",
+      "kind": "junk_value_api",
+      "justification": "Nat.card would vanish on an infinite Hom type. For a knot closure homCountKnot_closedBraid uses ArtinBraidGroupPresentation at each basepoint and a finite fixed-tuple type. Complement nonemptiness and isotopy transport justify the minimum on knots."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.homflyKnot",
+      "kind": "junk_value_api",
+      "justification": "The knot predicate provides a presentation and HOMFLYIsotopyInvariance identifies the polynomial values of all presentations. Off that domain the choice may be arbitrary."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.homflySliceAt",
+      "kind": "division_operator",
+      "justification": "Positive order makes q nonzero. The exclusions q ≠ ±1 in part B also make q−q⁻¹ nonzero, including for negative Laurent powers."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.hypDist",
+      "kind": "division_operator",
+      "justification": "Both heights are strictly positive by the H3 subtype. Thus the divisor is positive and the arcosh argument is at least one."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.hypVol",
+      "kind": "division_operator",
+      "justification": "The upper half-space subtype forces t > 0, so the density 1/t³ is finite at each point."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.jonesOfHOMFLY",
+      "kind": "division_operator",
+      "justification": "In the Jones conversion k/2 is evaluated on the retained even nonnegative exponents, giving the exact power of z²."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.jonesOfHOMFLY",
+      "kind": "modulo_operator",
+      "justification": "The remainder test and sign test select even nonnegative z exponents. homflyBraid_z_support gives this support for a knot closure."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.jonesOfHOMFLY",
+      "kind": "nat_truncating_sub",
+      "justification": "On the selected branch the halved exponent is nonnegative. Int.toNat preserves that value when forming the Laurent power."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.kernel_principle_A",
+      "kind": "nat_truncating_sub",
+      "justification": "All braid data in the principle share the explicit n ≥ 3 bound. The alphabet therefore has n−1 positions and no truncation affects the length estimate."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.laurentEvalNegOne",
+      "kind": "modulo_operator",
+      "justification": "Integer remainder modulo two handles negative exponents too, matching the sign of each power of −1."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modActArc",
+      "kind": "junk_value_api",
+      "justification": "Postcomposition preserves essential arcs. modActArc_mk identifies the chosen class on representatives, making the fallback unnecessary."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modActCurve",
+      "kind": "junk_value_api",
+      "justification": "The image of an essential curve is represented by postcomposition, as certified by modActCurve_mk."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modActPMF",
+      "kind": "junk_value_api",
+      "justification": "The projective pullback by the inverse preserves the nonzero curve closure. modActPMF_val identifies the value of the choice there."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modInv",
+      "kind": "junk_value_api",
+      "justification": "Inverse representatives exist and modInv_mk identifies their inverse class independently of the representative."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modMul",
+      "kind": "junk_value_api",
+      "justification": "Composition of representatives supplies the witness. modMul_mk gives the class of the composition with the right factor applied first."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ocneanuTrace",
+      "kind": "nat_truncating_sub",
+      "justification": "The flagged split factor subtracts Laurent monomials. The separate natural decrement of the coset index is in the branch where that index is nonzero."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.rfcGenAct",
+      "kind": "nat_truncating_sub",
+      "justification": "The recursion eliminates impossible indices at sizes zero and one. The successor branch carries the predecessor bound into the smaller tensor product."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.rfcScalar",
+      "kind": "junk_value_api",
+      "justification": "A general endomorphism may lack a scalar. The simple-object calculation rfc_endo_eq_scalar and the simple unit justify the twist and trace choices. twistScalar_ne_zero guards signed powers."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.rfcWordAct",
+      "kind": "nat_truncating_sub",
+      "justification": "The morphism fold uses Fin (n−1) at each step, and an empty word gives the identity even on the zeroth tensor power."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.rtKnot",
+      "kind": "junk_value_api",
+      "justification": "On a knot the presentation predicate is inhabited. rtBraid_eq_of_isotopic under MarkovTheorem makes the selected value independent of the word."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.seifertGenus",
+      "kind": "junk_value_api",
+      "justification": "An empty set of bicollared surfaces would yield zero. General existence for tame knots is background. StallingsPositiveBraidGenus fixes this minimum for the positive closures in C, and the proof establishes divergence."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.seifertGlue",
+      "kind": "division_operator",
+      "justification": "The angular denominator is 8g+1 in the reals, positive for every natural g. There are no band indices when g is zero."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.seifertGlue",
+      "kind": "nat_truncating_sub",
+      "justification": "The reversed attaching coordinate 1−s is real subtraction on the unit interval, so it reverses the edge without natural truncation."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.sharp_volume_dichotomy_B",
+      "kind": "division_operator",
+      "justification": "The coefficient 153/10 is computed in ℝ. Division by ten gives exactly 15.3."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.sharp_volume_dichotomy_B",
+      "kind": "junk_value_api",
+      "justification": "The logarithm is natural and its argument is at least two because knotDet is a natural number cast to ℝ."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.sigma",
+      "kind": "nat_truncating_sub",
+      "justification": "An Artin generator requires a witness i < n−1. No generator can be formed when n ≤ 1."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.sl2ActFarey",
+      "kind": "junk_value_api",
+      "justification": "Arbitrary matrices can trigger the fallback. For determinant one the matrix preserves primitivity and sign classes, as captured by sl2ActFarey_mk."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.stableTransLen",
+      "kind": "division_operator",
+      "justification": "Every denominator is a real cast of k ≥ 1. The zero-index value of the corresponding sequence cannot change its limit at infinity."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.stableTransLen",
+      "kind": "junk_value_api",
+      "justification": "The ratio set contains the k = 1 term and is bounded below by zero. Connectedness and distance preservation justify the limit interpretation by tendsto_dist_iterate_div."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.stepPos",
+      "kind": "nat_truncating_sub",
+      "justification": "The letter index certifies both possible output positions of the swap to be strictly below n."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.strandAt",
+      "kind": "division_operator",
+      "justification": "The centre and radius of each moving strand use complex halves with fixed nonzero divisor two."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.strandAt",
+      "kind": "nat_truncating_sub",
+      "justification": "The index belongs to the adjacent alphabet. The time fraction subtracts the cast prefix length in ℝ, and an absent letter gives the tracked endpoint."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.strandPoints",
+      "kind": "division_operator",
+      "justification": "The midpoint and the two displacements use denominator two in ℂ. Each displacement is nonzero."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.strandPoints",
+      "kind": "nat_truncating_sub",
+      "justification": "Only an actual letter selects an adjacent pair. The fractional time is real and the absent-letter branch includes the final time."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.toS3",
+      "kind": "division_operator",
+      "justification": "The normalizing inverse is taken at the strictly positive square root of one plus a squared norm."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.toS3",
+      "kind": "junk_value_api",
+      "justification": "The radicand ‖ζ‖²+1 is at least one. The definition supplies the positivity proof for the sphere normalization."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.torusBraid2",
+      "kind": "nat_truncating_sub",
+      "justification": "The two-strand alphabet has one position. The repetition count is the absolute integer magnitude, with a separate sign for negative powers."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.torusToSphere4",
+      "kind": "division_operator",
+      "justification": "For circle inputs R is positive. The factor 1−X vanishes at the pole (1,1), where total division returns zero for the fraction. The primitive shifted slopes avoid that pole by their transverse phase ±i."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.torusToSphere4",
+      "kind": "junk_value_api",
+      "justification": "The radicand is a sum of squares. On two unit circles simultaneous zero real parts force the imaginary product to have magnitude one. Thus R is positive there."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.unknot",
+      "kind": "nat_truncating_sub",
+      "justification": "This is explicitly the empty word on one strand, with zero generator positions and a valid one-cycle permutation."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.unknottingNumber",
+      "kind": "junk_value_api",
+      "justification": "The natural minimum defaults to zero if no crossing family exists. General finiteness is background for tame knots. KegelPositiveBraidUnknotting fixes this value on the positive words in C where genus diverges."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.vOct",
+      "kind": "division_operator",
+      "justification": "The integral endpoint π/4 has fixed nonzero real denominator four."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.vOct",
+      "kind": "junk_value_api",
+      "justification": "The logarithmic singularity at zero is integrable. intervalIntegrable_log_two_sin and the integral estimates leading to vOct_lt prevent reliance on the nonintegrable default."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.vol",
+      "kind": "junk_value_api",
+      "justification": "Hyperbolicity supplies a witness, covolume_pos gives positivity and vol_eq_of_hasHypVolume uses MostowPrasadRigidity for uniqueness. Outside the hyperbolic locus the empty infimum gives zero and does not affect boundedness."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.whole_alexander_dichotomy_D",
+      "kind": "nat_truncating_sub",
+      "justification": "The identity-matrix test is over words on four strands. There are exactly three adjacent positions regardless of the fibre cutoff."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.wordExpSum",
+      "kind": "nat_truncating_sub",
+      "justification": "The alphabet may be empty, giving sum zero. The signs and the sum live in ℤ so negative letters contribute −1."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.wordLength",
+      "kind": "junk_value_api",
+      "justification": "braidOf_surjective supplies a word for every group element, so the infimum is attained. The empty word realizes zero for the identity."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.wordLength",
+      "kind": "nat_truncating_sub",
+      "justification": "The competing lengths are list lengths over the adjacent alphabet. Its empty cases admit just the identity spelling."
+    },
+    {
+      "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.wordPerm",
+      "kind": "nat_truncating_sub",
+      "justification": "The permutation product uses well-defined adjacent swaps and gives the identity when the list is empty."
+    }
+  ],
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "external_hypotheses": [
+    {
+      "citation": "G. Prasad (1973), Strong rigidity of Q-rank 1 lattices, Invent. Math. 21, 255-286, extending G. D. Mostow (1968), Quasi-conformal mappings in n-space and the rigidity of hyperbolic space forms, Publ. Math. IHES 34, 53-104",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MostowPrasadRigidity"
+    },
+    {
+      "citation": "Theorem 9.1 and Section 9.2 (central quotient exact sequence 1 -> Z(B_n) -> B_n -> Mod(S_{0,n+1}, p) -> 1 via geometric braid monodromy anti-homomorphism braidWordToMod, so modInv o braidWordToMod is the group embedding) in B. Farb and D. Margalit (2012), A Primer on Mapping Class Groups, Princeton University Press (cited as [Br] in sources/proof.md Section 1)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BirmanBraidMappingClass"
+    },
+    {
+      "citation": "W.-L. Chow (1948), On the algebraical braid group, Ann. of Math. 49, 654-658; Corollary 1.8.4 in J. S. Birman (1974), Braids, Links, and Mapping Class Groups; Section 9.2 in B. Farb and D. Margalit (2012), A Primer on Mapping Class Groups (center Z(B_n) = <Delta^2> for n >= 3)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BraidGroupCenter"
+    },
+    {
+      "citation": "Section 2.1 in J. S. Birman (1974), Braids, Links, and Mapping Class Groups, and Section 9.1 in B. Farb and D. Margalit (2012), A Primer on Mapping Class Groups (the complement of a closed braid and its braid axis is the mapping torus of the braid's geometric monodromy, and Dehn filling the preferred axis cusp along the axis meridian, a slope q omega_1 +- omega_2 intersecting the fibre boundary omega_1 once, recovers S^3 \\ cl(w))",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BraidAxisDehnFilling"
+    },
+    {
+      "citation": "Exposé 8 in A. Fathi, F. Laudenbach, and V. Poénaru (1979/2012), Thurston's Work on Surfaces (Travaux de Thurston sur les surfaces), Princeton University Press (PMF(S) is homeomorphic to a sphere, hence compact Hausdorff; cited as [NT] in sources/proof.md Section 1)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonPMFCompactHausdorff"
+    },
+    {
+      "citation": "Exposé 8 in A. Fathi, F. Laudenbach, and V. Poénaru (1979/2012), Thurston's Work on Surfaces, Princeton University Press (nonvanishing and injectivity of the intersection-functional map from simple closed curves to PMF(S); cited as [NT] in sources/proof.md Section 1)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonCurveEmbeddingPMF"
+    },
+    {
+      "citation": "Exposé 12, Theorem 12.1 in A. Fathi, F. Laudenbach, and V. Poénaru (1979/2012), Thurston's Work on Surfaces, Princeton University Press (north-south dynamics of pseudo-Anosov mapping classes on PMF(S) with distinct minimal fixed points F^+, F^-; cited as [NT] in sources/proof.md Section 1)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.NielsenThurstonDynamics"
+    },
+    {
+      "citation": "Exposé 12, Proposition 12.2 and Section 12.4 in A. Fathi, F. Laudenbach, and V. Poénaru (1979/2012), Thurston's Work on Surfaces, Princeton University Press (unique ergodicity of minimal foliations fixed by a pseudo-Anosov mapping class; cited as [NT] in sources/proof.md Section 1)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.PseudoAnosovUniqueErgodicity"
+    },
+    {
+      "citation": "Exposé 4, Appendix in A. Fathi, F. Laudenbach, and V. Poénaru (1979/2012), Thurston's Work on Surfaces (cited as [Tw] in sources/proof.md Section 1)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.DehnTwistConvergence"
+    },
+    {
+      "citation": "Theorem 14.1 in B. Farb and D. Margalit (2012), A Primer on Mapping Class Groups (Thurston-Penner construction, cited as [PA] in sources/proof.md Section 1)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonPennerPseudoAnosov"
+    },
+    {
+      "citation": "Section 3.4 in B. Farb and D. Margalit (2012), A Primer on Mapping Class Groups (faithfulness of the action of Mod(S_{0,m}) on isotopy classes of essential simple closed curves for m >= 5, i.e. n >= 4; cited as [Cu] in sources/proof.md Section 1)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FarbMargalitCurveFaithful"
+    },
+    {
+      "citation": "Section 2.2.5, Proposition 1.5, and Proposition 2.6 in B. Farb and D. Margalit (2012), A Primer on Mapping Class Groups, Princeton University Press (the hyperelliptic torus double cover induces a bijection FareySlope ≃ Curve 3 via IsFareyCurve with geometric intersection formula i(p/q, r/s) = 2|ps - qr|; cited as [Cu] in sources/proof.md Section 1)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FourPuncturedSphereSlopes"
+    },
+    {
+      "citation": "Section 2.2.5 and Proposition 2.7 in B. Farb and D. Margalit (2012), A Primer on Mapping Class Groups, Princeton University Press (Mod(S_{0,4}) = PSL(2, Z) semidirect (Z/2)^2, giving a faithful projective PSL(2, Z) representation of the preferred-puncture stabilizer Mod(S_{0,4}, p) acting on torus-cover Farey slopes; cited as [Cu] in sources/proof.md Section 1)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FourPuncturedSpherePSL2"
+    },
+    {
+      "citation": "Theorem 1.1 in H. A. Masur and Y. N. Minsky (1999), Geometry of the complex of curves I: Hyperbolicity, Invent. Math. 138, 103-149, arXiv:math/9804098 (connectedness and Gromov hyperbolicity of the curve graph C(S_{0,n+1}) for all n >= 3 including the Farey graph; cited as [MM] in sources/proof.md Section 1)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MasurMinskyHyperbolic"
+    },
+    {
+      "citation": "Proposition 4.6 (Proposition 3.6 in arXiv:math/9804098) in H. A. Masur and Y. N. Minsky (1999), Geometry of the complex of curves I: Hyperbolicity, Invent. Math. 138, 103-149 (positivity of stable translation length tau(f) > 0 for every pseudo-Anosov class on non-sporadic surfaces, here n >= 4; cited as [MM] in sources/proof.md Section 1)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MasurMinskyPositiveTranslation"
+    },
+    {
+      "citation": "Theorems 1.3 and 1.4 and Section 4 in E. Klarreich (2018), The boundary at infinity of the curve complex and the relative Teichmüller space, arXiv:1803.10339 (Gromov boundary identification of the curve graph with unmeasured minimal foliations up to topological equivalence; cited as [Kl] in sources/proof.md Section 1)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.KlarreichBoundary"
+    },
+    {
+      "citation": "Theorem III.H.1.7 (stability of quasi-geodesics) in M. R. Bridson and A. Haefliger (1999), Metric Spaces of Non-Positive Curvature, Springer (cited in sources/proof.md Section 1 and Lemma 2.3)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BridsonHaefligerQuasiGeodesic"
+    },
+    {
+      "citation": "Theorem 1 in A. Hatcher (1991), On triangulations of surfaces, Topology Appl. 40, 189-194 (contractibility, hence connectivity, of the arc complex A(S_{0,n+1}, p) for n >= 3; used in Section 2 of D. Futer and S. Schleimer (2014), arXiv:1108.5748)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ArcGraphConnected"
+    },
+    {
+      "citation": "W. P. Thurston (1986/1998), Hyperbolic structures on 3-manifolds, II: Surface groups and 3-manifolds which fiber over the circle, arXiv:math/9801045 (cited as [Hyp] in sources/proof.md Section 1)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonMappingTorusHyperbolic"
+    },
+    {
+      "citation": "Theorem 1.5 in D. Futer and S. Schleimer (2014), Cusp geometry of fibered 3-manifolds, Amer. J. Math. 136, 309-356, arXiv:1108.5748 (cited as [FS] in sources/proof.md Section 1)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FuterSchleimerCuspHeight"
+    },
+    {
+      "citation": "Theorem 1.1 in D. Futer, E. Kalfagianni, and J. S. Purcell (2008), Dehn filling, volume, and the Jones polynomial, J. Differential Geom. 78, 429-464, arXiv:math/0612138 (cited as [FKP1] in sources/proof.md Section 1)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPLongDehnFilling"
+    },
+    {
+      "citation": "Theorem 5.1 in D. Futer, E. Kalfagianni, and J. S. Purcell (2010), Cusp areas of Farey manifolds and applications to knot theory, Int. Math. Res. Not. IMRN 2010, no. 23, 4434-4497, arXiv:0808.2716 (Schreier-Birman-Menasco conjugacy normal form in B_3; cited as [FKP2] in sources/proof.md Section 1)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPThreeBraidNormalForm"
+    },
+    {
+      "citation": "Theorem 5.5 in D. Futer, E. Kalfagianni, and J. S. Purcell (2010), Cusp areas of Farey manifolds and applications to knot theory, Int. Math. Res. Not. IMRN 2010, no. 23, 4434-4497, arXiv:0808.2716 (non-generic closed 3-braids are non-hyperbolic; cited as [FKP2] in sources/proof.md Section 1)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPThreeBraidHyperbolic"
+    },
+    {
+      "citation": "Theorem 5.6 in D. Futer, E. Kalfagianni, and J. S. Purcell (2010), Cusp areas of Farey manifolds and applications to knot theory, Int. Math. Res. Not. IMRN 2010, no. 23, 4434-4497, arXiv:0808.2716 (volume bound vol(cl(w)) < 4 v_8 s for generic hyperbolic closed 3-braids; cited as [FKP2] in sources/proof.md Section 1)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPThreeBraidVolume"
+    },
+    {
+      "citation": "Corollary 2.5 in W. P. Thurston (1982), Three dimensional manifolds, Kleinian groups and hyperbolic geometry, Bull. Amer. Math. Soc. 6, 357-381 (torus knots, including the unknot and T(2, k) for odd k, have Seifert-fibred complements and admit no complete finite-volume hyperbolic metric)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.TorusKnot2NonHyperbolic"
+    },
+    {
+      "citation": "E. Artin (1925), Theorie der Zöpfe, Abh. Math. Sem. Univ. Hamburg 4, 47-72, and Theorem 2.2 in J. S. Birman (1974), Braids, Links, and Mapping Class Groups (Artin's presentation of the fundamental group of a closed braid complement, cited in sources/proof.md Lemma 3.4)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ArtinBraidGroupPresentation"
+    },
+    {
+      "citation": "Theorem 1.8 in J. S. Birman (1974), Braids, Links, and Mapping Class Groups, and Chapters 1-2 in C. Kassel and V. Turaev (2008), Braid Groups, Springer (Artin's presentation theorem: words representing the same element of B_n have ambiently isotopic geometric closures in S^3)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ArtinBraidClosureInvariance"
+    },
+    {
+      "citation": "Theorem 2.3 in J. S. Birman (1974), Braids, Links, and Mapping Class Groups, and Chapter 2 in C. Kassel and V. Turaev (2008), Braid Groups, Springer (Markov's theorem: positive stabilization w -> w * sigma_n preserves the oriented ambient isotopy class of a closed braid)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MarkovBraidStabilization"
+    },
+    {
+      "citation": "Theorem 6.2 and Section 10 in V. F. R. Jones (1987), Hecke algebra representations of braid groups and link polynomials, Ann. of Math. 126, 335-388 (ambient isotopy invariance of the Ocneanu-trace HOMFLY braid polynomial realizing P(unknot) = 1 and a^{-1} P_+ - a P_- = z P_0)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.HOMFLYIsotopyInvariance"
+    },
+    {
+      "citation": "A. A. Markov (1936), Über die freie Äquivalenz der geschlossenen Zöpfe, Rec. Math. [Mat. Sbornik] N.S. 1(43), 73-78; Theorem 2.3 in J. S. Birman (1974), Braids, Links, and Mapping Class Groups; Chapter 2 in C. Kassel and V. Turaev (2008), Braid Groups, Springer (Markov's theorem, for closures that are knots: braid words with isotopic oriented closures are related by finitely many braid relations, conjugations, stabilizations w -> w * sigma_n^{+-1} and destabilizations)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MarkovTheorem"
+    },
+    {
+      "citation": "Theorem 2 in J. R. Stallings (1978), Constructions of fibred knots and links, Proc. Sympos. Pure Math. 32, Amer. Math. Soc., 55-60 (canonical Seifert surface of a positive braid closure is a fibre surface, hence minimal genus 2g(K) + n = |w| + 1; cited as [Pos] in sources/proof.md Section 1)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.StallingsPositiveBraidGenus"
+    },
+    {
+      "citation": "u(K) = g(K) for closures of positive braids. The bound u <= g: L. Rudolph (1983), Braided surfaces and Seifert ribbons for closed braids, Comment. Math. Helv. 58, 1-37, and Theorem 1.2 in M. Kegel, L. Lewark, N. Manikandan, F. Misev, L. Mousseau, and M. Silvero (2024), On unknotting fibered positive knots and braids, arXiv:2312.07339v2. The bound u >= g: L. Rudolph (1993), Quasipositivity as an obstruction to sliceness, Bull. Amer. Math. Soc. 29, 51-59, arXiv:math/9307233 (cited as [Pos] in sources/proof.md Section 1)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.KegelPositiveBraidUnknotting"
+    },
+    {
+      "citation": "Corollary 2.4 in J. Franks and R. F. Williams (1987), Braids and the Jones polynomial, Trans. Amer. Math. Soc. 303, 97-108 (cited as [Pos] in sources/proof.md Section 1)",
+      "class": "external_literature_not_in_mathlib",
+      "name": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FranksWilliamsBraidIndex"
+    }
+  ],
+  "open_problems": []
+}

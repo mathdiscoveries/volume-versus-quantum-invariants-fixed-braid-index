@@ -1,0 +1,688 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: Unbounded hyperbolic volume among knots of fixed braid index sharing quantum invariants
+  description: (A) Given n≥3, β∈B_n and finitely many normal subgroups of B_n, none central, some c>0 and pure braids
+    h_k in all of them, exponent sum 0, length O(k), make the closure of h_k·β·Δ^(2m) hyperbolic of volume ≥ck
+    for large k, all m∈ℤ. (B) On knots of braid index ≤b (integer b≥1), fix finitely many HOMFLY slices at roots of unity
+    q≠±1, framing-independent Reshetikhin–Turaev invariants (simple objects, complex ribbon fusion categories),
+    counts |Hom(π₁(S³-K),G)| (G finite), and all rational Vassiliev invariants to some order. All joint fibres have
+    bounded volume iff b≤2, or b=3 and some q²=-1. (C) Let J be a knot, S a finite set of roots of unity, integer n≥max(3,b(J)).
+    If -1∉S, n≥5 is odd, or n=4 and J is trivial, hyperbolic positive-braid knots of braid index n, unbounded genus,
+    and volume ≥c·genus (c>0) share V_J on S. (D) Alexander fibres have bounded volume for b≤3 and, if nonempty,
+    unbounded volume for b≥5. Lean proves (A)–(D) and their conjunction, assuming 33 cited theorems. Generated and checked
+    by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/volume-versus-quantum-invariants-fixed-braid-index
+  authors:
+  - Tyler B. Hughes
+  license: Apache-2.0
+  responsible_maintainers:
+  - Tyler B. Hughes
+classification:
+  arxiv:
+  - math.GT
+  - math.QA
+  msc2020:
+  - 57K10
+  - 57K16
+  - 57K32
+  - 20F36
+sources:
+- title: Unbounded hyperbolic volume among knots of fixed braid index sharing quantum invariants
+  authors:
+  - Tyler B. Hughes
+  id: "https://doi.org/10.5281/zenodo.25757603"
+  type: paper
+  location: "https://doi.org/10.5281/zenodo.25757603"
+  relationship: formalizes
+  author_endorsement: participated
+  note: "Companion paper. Lean states and proves its parts (A) to (D) and their conjunction, assuming 33 theorems from the literature. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/volume-versus-quantum-invariants-fixed-braid-index."
+- title: Toward classification of conformal theories
+  authors:
+  - Cumrun Vafa
+  id: https://doi.org/10.1016/0370-2693(88)91603-6
+  type: paper
+  location: Phys. Lett. B 206 (1988), 421–426
+  relationship: adapts
+  author_endorsement: n/a
+  note: lemma_3_3_vafa adapts Vafa's determinant argument. It proves that for a ribbon fusion category over C there
+    is m ≥ 1 such that the twist of every simple object is an m-th root of unity. Modularity is not assumed.
+- title: Braid commutators and Vassiliev invariants
+  authors:
+  - Theodore B. Stanford
+  id: https://doi.org/10.2140/pjm.1996.174.269
+  type: paper
+  location: Pacific J. Math. 174 (1996), 269–276
+  relationship: formalizes
+  author_endorsement: n/a
+  note: 'lemma_3_6_vassiliev_inv formalizes one direction, for knots: multiplying a braid by an element of the (v+1)-th
+    term of the lower central series of the pure braid group keeps every rational Vassiliev invariant of order at
+    most v of its closure, when the closure is a knot. It assumes ArtinBraidClosureInvariance.'
+- title: Vassiliev invariants and knots modulo pure braid subgroups
+  authors:
+  - Theodore B. Stanford
+  id: https://arxiv.org/abs/math/9805092
+  type: paper
+  location: arXiv:math/9805092, Theorem 0.2
+  relationship: formalizes
+  author_endorsement: n/a
+  note: 'lemma_3_6_vassiliev_inv formalizes one direction of Theorem 0.2: for r ≥ 1, knots that agree modulo the r-th term
+    of the lower central series of a pure braid group have the same Vassiliev invariants of order less than r.
+    It is stated for rational invariants and assumes ArtinBraidClosureInvariance. The converse is not formalized.'
+- title: The Burau representation is not faithful for n = 5
+  authors:
+  - Stephen Bigelow
+  id: https://arxiv.org/abs/math/9904100
+  type: paper
+  location: Geom. Topol. 3 (1999), 397–404, Theorem 1.2
+  relationship: formalizes
+  author_endorsement: n/a
+  note: doi:10.2140/gt.1999.3.397. bigelowOmega_mem_burauKer checks that ω has trivial unreduced Burau
+    matrix, and lemma_6_1_burauKer_not_le_center for n = 5 gives Theorem 1.2, assuming BraidGroupCenter. With B = u⁻¹v⁻¹uv as in Bigelow (pp. 399, 403), commWord gives the conjugate ω = uvu⁻¹v⁻¹ = (uv)B(uv)⁻¹. That ω is not trivial is proved by another argument, on a Temperley–Lieb cell module.
+- title: The Burau representation is not faithful for n ≥ 6
+  authors:
+  - D. D. Long
+  - M. Paton
+  id: https://doi.org/10.1016/0040-9383(93)90030-Y
+  type: paper
+  location: Topology 32 (1993), 439–447
+  relationship: independently-proves
+  author_endorsement: n/a
+  note: lemma_6_1_burauKer_not_le_center for n ≥ 6 proves that the kernel of the unreduced Burau representation
+    is not contained in the centre, assuming BraidGroupCenter. The proof uses the image of a conjugate of Bigelow's 5-strand braid.
+- title: A note on the normal subgroups of mapping class groups
+  authors:
+  - D. D. Long
+  id: https://doi.org/10.1017/S0305004100063957
+  type: paper
+  location: Math. Proc. Cambridge Philos. Soc. 99 (1986), 79–87
+  relationship: independently-proves
+  author_endorsement: n/a
+  note: For braid groups, Long’s result gives a nontrivial intersection for any two normal subgroups not contained in the centre. lemma_2_7_inter_noncentral
+    proves for n ≥ 3 that two normal subgroups of B_n not contained in the centre have an intersection not contained
+    in the centre. It assumes 14 theorems from the literature on surfaces and braids. Long's proof was not compared.
+- title: The braid group and other groups
+  authors:
+  - F. A. Garside
+  id: https://doi.org/10.1093/qmath/20.1.235
+  type: paper
+  location: Quart. J. Math. 20 (1969), 235–254
+  relationship: adapts
+  author_endorsement: n/a
+  note: "The written proof of (C), sources/proof.md §5.3, uses Garside's factorization of the half twist, Δ = X_i σ_i with X_i a positive word, to turn the words of the witnesses into positive braids. It is used as quoted in Birman and Brendle (2005), §5.1, item (G3). The original article was not read. Lean proves separately, in exists_posWord_fullTwist_mul_inv_sigma, that the full twist times the inverse of any generator is a positive braid."
+- title: State models and the Jones polynomial
+  authors:
+  - Louis H. Kauffman
+  id: https://doi.org/10.1016/0040-9383(87)90009-7
+  type: paper
+  location: Topology 26 (1987), 395–407
+  relationship: adapts
+  author_endorsement: n/a
+  note: Introduces the bracket state model of the Jones polynomial. The written proof of (C) names Kauffman for the
+    homomorphism from B_n to the units of the Temperley–Lieb diagram algebra. It is used here as quoted in Kauffman
+    and Lomonaco (2007), §5. That section credits the representation to Jones and the diagrammatic approach to
+    Kauffman. The original was not read, only its abstract. Lean does not define the diagram algebra. tlGenUnit and tlCellRep adapt
+    the formula σ_i ↦ A·1 + A⁻¹ E_i to the cell modules, and the proof of positive_braid_witnesses_C uses tlCellRep.
+- title: A 3-Stranded Quantum Algorithm for the Jones Polynomial
+  authors:
+  - Louis H. Kauffman
+  - Samuel J. Lomonaco, Jr.
+  id: https://arxiv.org/abs/0706.0020
+  type: paper
+  location: Proc. SPIE 6573 (2007), 65730T; arXiv:0706.0020, §§4–5 (PDF pp. 4–7)
+  relationship: adapts
+  author_endorsement: n/a
+  note: doi:10.1117/12.719399. Checked in §§4–5 (PDF pp. 4–7), not read in full. Section 4 treats the
+    Temperley–Lieb diagram algebra over ℤ[A,A⁻¹] with δ = −A² − A⁻². The Jones representation for general n in §5 (p. 6) sends σ_i to A·1 + A⁻¹ E_i and σ_i⁻¹ to A⁻¹·1 + A E_i,
+    with b_i and U_i there denoting σ_i and E_i here. Lean adapts this formula directly to the cell modules for
+    any unit A in a commutative ring with δ = −A² − A⁻². In TLCell, tlGenUnit verifies the inverses and
+    tlCellRep checks the braid relations directly on the cell modules. Part (C) uses these actions to compare
+    Jones evaluations via jonesEvalKnot_eq_of_tlCellRep_eq in TLJones.
+- title: A kernel of a braid group representation yields a knot with trivial knot polynomials
+  authors:
+  - Tetsuya Ito
+  id: https://arxiv.org/abs/1402.2028
+  type: paper
+  location: Math. Z. 280 (2015), 347–353, Theorem 1 and Corollary 2
+  relationship: adapts
+  author_endorsement: n/a
+  note: 'doi:10.1007/s00209-015-1426-7. In Theorem 1, multiplying an n-braid that closes to the unknot by a suitable element of a noncentral normal subgroup of B_n gives a hyperbolic knot of braid index n and arbitrarily large genus. Corollary 2 gives infinitely many hyperbolic knots sharing a given knot’s values of finitely many quantum invariants if every corresponding representation is nonfaithful on B_n. kernel_principle_A changes that result: it bounds
+    volume instead of genus. For finitely many subgroups it gives a sequence of braids h_k and a c > 0 such that,
+    once k is large, the closure of h_k β Δ^(2m) has volume at least c·k for every integer m. Its proof is different
+    and uses the curve graph and Dehn filling.'
+- title: Properties of closed 3-braids
+  authors:
+  - Alexander Stoimenow
+  id: https://arxiv.org/abs/math/0606435
+  type: paper
+  location: arXiv:math/0606435, Theorem 4.1
+  relationship: adapts
+  author_endorsement: n/a
+  note: Stoimenow proves that only finitely many 3-braid links share a given nonzero Alexander polynomial. The first
+    part of whole_alexander_dichotomy_D proves only a consequence for b ≤ 3, that hyperbolic knots of braid index
+    at most b with the same Alexander polynomial have bounded volume. It goes through the determinant and assumes
+    theorems from the literature. Finiteness is not proved.
+- title: Alexander polynomial, finite type invariants and volume of hyperbolic knots
+  authors:
+  - Efstratia Kalfagianni
+  id: https://arxiv.org/abs/math/0411384
+  type: paper
+  location: Algebr. Geom. Topol. 4 (2004), 1111–1123
+  relationship: background
+  author_endorsement: n/a
+  note: doi:10.2140/agt.2004.4.1111. Constructs hyperbolic knots of large volume with trivial Alexander polynomial
+    and, up to a low order, the finite type invariants of the unknot. The braid index is not bounded. Not used in Lean.
+- title: A note on quantum 3-manifold invariants and hyperbolic volume
+  authors:
+  - Efstratia Kalfagianni
+  id: https://arxiv.org/abs/0710.0076
+  type: paper
+  location: arXiv:0710.0076
+  relationship: background
+  author_endorsement: n/a
+  note: Constructs hyperbolic knots of large volume that share quantum invariants at finitely many roots of unity
+    of large order with the unknot. The braid index is not bounded. Not used in Lean.
+- title: Positive knots, closed braids and the Jones polynomial
+  authors:
+  - Alexander Stoimenow
+  id: https://arxiv.org/abs/math/9805078
+  type: paper
+  location: arXiv:math/9805078v3
+  relationship: background
+  author_endorsement: n/a
+  note: Shows that only finitely many positive knots share a whole knot polynomial. Context for part (C), which
+    fixes values at finitely many roots of unity. Not used in Lean.
+- title: Unity of Jones polynomials in the unit circle and the plane
+  authors:
+  - Michał Jabłonowski
+  id: https://arxiv.org/abs/2603.14585
+  type: paper
+  location: arXiv:2603.14585, Theorem 2.1
+  relationship: background
+  author_endorsement: n/a
+  note: For each root of unity other than -1, some knot in a family of double-twist knots has Jones polynomial 1
+    there. Context for part (C). Not used in Lean.
+- title: Generators for the hyperelliptic Torelli group and the kernel of the Burau representation at t = -1
+  authors:
+  - Tara Brendle
+  - Dan Margalit
+  - Andrew Putman
+  id: https://arxiv.org/abs/1211.4018
+  type: paper
+  location: Invent. Math. 200 (2015), 263–310, Theorem C
+  relationship: independently-proves
+  author_endorsement: n/a
+  note: doi:10.1007/s00222-014-0537-9. Theorem C gives generators for the kernel of the Burau representation at t = −1.
+    For odd n ≥ 3, burauHomR_negOne_fullTwist_sq_eq_one independently proves by matrix calculation that Δₙ⁴ lies in this
+    kernel. The proof of burauHomR_negOne_ker_not_le_center embeds Δ₃⁴ in Bₙ for n ≥ 4. Lean does not prove the full
+    generation theorem.
+- title: 3-coloring and other elementary invariants of knots
+  authors:
+  - Jozef H. Przytycki
+  id: https://doi.org/10.4064/-42-1-275-295
+  type: paper
+  location: Banach Center Publ. 42 (1998), 275–295; arXiv:math/0608172
+  relationship: adapts
+  author_endorsement: n/a
+  note: The written proof of (C) uses the Fox colouring formula via the homology of the double branched
+    cover [Co]. In positive_braid_witnesses_C, Lean obtains the evaluations at -1 via Burau minors, including burauHomR_negOne_minors_span,
+    without the cover.
+- title: "Braid ordering and the geometry of closed braid"
+  authors:
+  - Tetsuya Ito
+  id: https://arxiv.org/abs/0805.1447
+  type: paper
+  location: Geom. Topol. 15 (2011), 473–498
+  relationship: background
+  author_endorsement: n/a
+  note: "doi:10.2140/gt.2011.15.473. If a braid closes to a knot and has Dehornoy floor at least three, the knot is hyperbolic if and only if the braid is pseudo-Anosov. Volumes are not estimated. Not used in Lean."
+- title: "Cusp shape and fractional Dehn twists of fibred hyperbolic 3-manifolds"
+  authors:
+  - Misha Schmalian
+  id: https://arxiv.org/abs/2411.08966
+  type: paper
+  location: Trans. Amer. Math. Soc. 379 (2026), 4479–4507
+  relationship: background
+  author_endorsement: n/a
+  note: "doi:10.1090/tran/9606. Theorem 4 estimates the volume of the hyperbolic closure of a braid with a large Dehornoy floor by the least length of a conjugate in a certain generating set, up to a factor that depends on n. No subgroups or invariants are prescribed. Not used in Lean."
+- title: "Braids: A Survey"
+  authors:
+  - Joan S. Birman
+  - Tara E. Brendle
+  id: https://arxiv.org/abs/math/0409205
+  type: paper
+  location: arXiv:math/0409205 (2005)
+  relationship: adapts
+  author_endorsement: n/a
+  note: "Survey with the formula for the Alexander polynomial of a closed braid from the reduced Burau matrix. Its §5.1, item (G3), states Garside's factorization of the half twist, which the written proof of (C) uses. Not used in Lean."
+- title: "The hyperbolization theorem for fibre manifolds of dimension 3"
+  authors:
+  - Jean-Pierre Otal
+  id: https://zbmath.org/0855.57003
+  type: paper
+  location: Astérisque 235 (1996), in French
+  relationship: background
+  author_endorsement: n/a
+  note: "A published proof of Thurston's theorem on mapping tori, which Lean assumes as ThurstonMappingTorusHyperbolic and cites from arXiv:math/9801045."
+- title: "Graphs, determinants of knots and hyperbolic volume"
+  authors:
+  - Alexander Stoimenow
+  id: https://doi.org/10.2140/pjm.2007.232.423
+  type: paper
+  location: Pacific J. Math. 232 (2007), 423–451
+  relationship: background
+  author_endorsement: n/a
+  note: "Bounds the volume of a nontrivial nonsplit alternating link by the logarithm of its determinant. Context for the bound at braid index 3 in part (B), which is not limited to alternating knots. Not used in Lean."
+- title: "The determinant and volume of 2-bridge links and alternating 3-braids"
+  authors:
+  - Stephan D. Burton
+  id: https://arxiv.org/abs/1704.02344
+  type: paper
+  location: arXiv:1704.02344
+  relationship: background
+  author_endorsement: n/a
+  note: "Proves vol(K) < 2π·log det(K) for hyperbolic alternating closed 3-braids. For these knots the bound is better than the one in part (B). Not used in Lean."
+- title: "Semi-adequate closed braids and volume"
+  authors:
+  - Adam Giambrone
+  id: https://arxiv.org/abs/1406.7337
+  type: paper
+  location: Topology Appl. 198 (2016), 1–21
+  relationship: background
+  author_endorsement: n/a
+  note: "Two-sided volume bounds for some semi-adequate closed 3-braids. Context for part (B). Not used in Lean."
+- title: "The Lorenz braid index and hyperbolic volume"
+  authors:
+  - Thiago de Paiva
+  - Connie On Yu Hui
+  - José Andrés Rodríguez Migueles
+  id: https://arxiv.org/abs/2609.14931
+  type: paper
+  location: arXiv:2609.14931
+  relationship: background
+  author_endorsement: n/a
+  note: "Notes that the braid index alone does not bound the volume, and bounds the volume by another index. No invariants are prescribed. Not used in Lean."
+- title: "The Burau representation of the braid group is faithful for n = 4"
+  authors:
+  - Vasudha Bharathram
+  - Joan S. Birman
+  - Tara E. Brendle
+  id: https://arxiv.org/abs/2607.05283
+  type: paper
+  location: arXiv:2607.05283
+  relationship: background
+  author_endorsement: n/a
+  note: "An unrefereed preprint that claims a proof that the Burau representation of B₄ is faithful. The proof was not checked here. If it is correct, the third part of (D) has a true conclusion. Not used in Lean."
+- title: Quasi-conformal mappings in n-space and the rigidity of hyperbolic space forms
+  authors:
+  - George D. Mostow
+  id: https://doi.org/10.1007/BF02684590
+  type: paper
+  location: Publ. Math. IHES 34 (1968), 53–104
+  relationship: background
+  author_endorsement: n/a
+  note: 'Assumed in Lean, not proved: MostowPrasadRigidity. Prasad extended the theorem to finite volume.'
+- title: Strong rigidity of Q-rank 1 lattices
+  authors:
+  - Gopal Prasad
+  id: https://doi.org/10.1007/BF01418789
+  type: paper
+  location: Invent. Math. 21 (1973), 255–286
+  relationship: background
+  author_endorsement: n/a
+  note: 'Assumed in Lean, not proved: MostowPrasadRigidity.'
+- title: A Primer on Mapping Class Groups
+  authors:
+  - Benson Farb
+  - Dan Margalit
+  id: https://doi.org/10.1515/9781400839049
+  type: book
+  location: Princeton University Press (2012)
+  relationship: adapts
+  author_endorsement: n/a
+  note: 'The written proof uses the twist images [Br] for noncentrality. It also uses faithfulness on curves [Cu].
+    Lean proves sigma_pow_not_mem_center and delta3_pow4_not_mem_center by matrices and derives the four-puncture
+    case of modActCurve_faithful from the slope hypotheses. Assumed in Lean, not proved: BirmanBraidMappingClass,
+    BraidGroupCenter, BraidAxisDehnFilling, ThurstonPennerPseudoAnosov, FarbMargalitCurveFaithful, FourPuncturedSphereSlopes,
+    FourPuncturedSpherePSL2.'
+- title: On the algebraical braid group
+  authors:
+  - Wei-Liang Chow
+  id: https://doi.org/10.2307/1969050
+  type: paper
+  location: Ann. of Math. 49 (1948), 654–658
+  relationship: background
+  author_endorsement: n/a
+  note: 'Assumed in Lean, not proved: BraidGroupCenter.'
+- title: Braids, Links, and Mapping Class Groups
+  authors:
+  - Joan S. Birman
+  id: https://doi.org/10.1515/9781400881420
+  type: book
+  location: Annals of Mathematics Studies 82, Princeton University Press (1974)
+  relationship: adapts
+  author_endorsement: n/a
+  note: 'The written proof uses the reduced Burau determinant and full-twist formulas [Bu]. For a
+    braid word on n ≥ 2 strands that closes to a knot, it also uses that the (n − 1) × (n − 1) minors of the unreduced
+    Burau matrix minus the identity generate the Alexander ideal. Lean proves this in burau_minors_span_eq from the
+    trace of the Hecke algebra. Lean uses this and a change of basis at -1 in lemma_4_1_a_det_lower and a
+    determinant argument in burauKer_inf_center_eq_bot. Assumed in Lean, not proved: BraidGroupCenter, BraidAxisDehnFilling,
+    ArtinBraidGroupPresentation, ArtinBraidClosureInvariance, MarkovBraidStabilization, MarkovTheorem.'
+- title: Thurston's Work on Surfaces
+  authors:
+  - Albert Fathi
+  - François Laudenbach
+  - Valentin Poénaru
+  id: https://doi.org/10.1515/9781400839032
+  type: book
+  location: Princeton University Press (2012)
+  relationship: adapts
+  author_endorsement: n/a
+  note: 'The written proof uses continuity of the action on PMF and equivariance of the curve map [NT]. Lean derives
+    these properties for the puncture stabilizer by reindexing functions in continuous_modActProj, modActProj_curveToProj
+    and modActPMF_val. Assumed in Lean, not proved: ThurstonPMFCompactHausdorff, ThurstonCurveEmbeddingPMF, NielsenThurstonDynamics,
+    PseudoAnosovUniqueErgodicity, DehnTwistConvergence.'
+- title: 'Geometry of the complex of curves I: Hyperbolicity'
+  authors:
+  - Howard A. Masur
+  - Yair N. Minsky
+  id: https://arxiv.org/abs/math/9804098
+  type: paper
+  location: Invent. Math. 138 (1999), 103–149; arXiv:math/9804098v2, Theorem 1.1 and Proposition 3.6
+  relationship: background
+  author_endorsement: n/a
+  note: 'doi:10.1007/s002220050343. Assumed in Lean, not proved: MasurMinskyHyperbolic, MasurMinskyPositiveTranslation.'
+- title: The boundary at infinity of the curve complex and the relative Teichmüller space
+  authors:
+  - Erica Klarreich
+  id: https://doi.org/10.4171/GGD/662
+  type: paper
+  location: Groups Geom. Dyn. 16 (2022), 705–723; arXiv:1803.10339, Theorems 1.3 and 1.4
+  relationship: background
+  author_endorsement: n/a
+  note: 'Assumed in Lean, not proved: KlarreichBoundary.'
+- title: Train tracks and the Gromov boundary of the complex of curves
+  authors:
+  - Ursula Hamenstädt
+  id: https://doi.org/10.1017/CBO9781139106993.009
+  type: paper
+  location: Spaces of Kleinian Groups, London Math. Soc. Lecture Note Ser. 329 (2006), 187–208; arXiv:math/0409611
+  relationship: background
+  author_endorsement: n/a
+  note: Another proof of Klarreich’s boundary theorem. The proof requires 3g − 3 + m ≥ 2 for genus g and m punctures, hence n ≥ 4 for the sphere with n + 1 punctures. Not used in Lean.
+- title: Metric Spaces of Non-Positive Curvature
+  authors:
+  - Martin R. Bridson
+  - André Haefliger
+  id: https://doi.org/10.1007/978-3-662-12494-9
+  type: book
+  location: Grundlehren der mathematischen Wissenschaften, Springer (1999)
+  relationship: background
+  author_endorsement: n/a
+  note: 'Assumed in Lean, not proved: BridsonHaefligerQuasiGeodesic.'
+- title: On triangulations of surfaces
+  authors:
+  - Allen Hatcher
+  id: https://doi.org/10.1016/0166-8641(91)90050-V
+  type: paper
+  location: Topology Appl. 40 (1991), 189–194
+  relationship: background
+  author_endorsement: n/a
+  note: 'Assumed in Lean, not proved: ArcGraphConnected.'
+- title: 'Hyperbolic structures on 3-manifolds, II: Surface groups and 3-manifolds which fiber over the circle'
+  authors:
+  - William P. Thurston
+  id: https://arxiv.org/abs/math/9801045
+  type: paper
+  location: arXiv:math/9801045
+  relationship: background
+  author_endorsement: n/a
+  note: 'Assumed in Lean, not proved: ThurstonMappingTorusHyperbolic.'
+- title: Three dimensional manifolds, Kleinian groups and hyperbolic geometry
+  authors:
+  - William P. Thurston
+  id: https://doi.org/10.1090/S0273-0979-1982-15003-0
+  type: paper
+  location: Bull. Amer. Math. Soc. 6 (1982)
+  relationship: background
+  author_endorsement: n/a
+  note: 'Assumed in Lean, not proved: TorusKnot2NonHyperbolic.'
+- title: Cusp geometry of fibered 3-manifolds
+  authors:
+  - David Futer
+  - Saul Schleimer
+  id: https://arxiv.org/abs/1108.5748
+  type: paper
+  location: Amer. J. Math. 136 (2014), 309–356, Theorem 1.5
+  relationship: background
+  author_endorsement: n/a
+  note: 'doi:10.1353/ajm.2014.0012. Assumed in Lean, not proved: FuterSchleimerCuspHeight.'
+- title: Dehn filling, volume, and the Jones polynomial
+  authors:
+  - David Futer
+  - Efstratia Kalfagianni
+  - Jessica S. Purcell
+  id: https://arxiv.org/abs/math/0612138
+  type: paper
+  location: J. Differential Geom. 78 (2008), 429–464, Theorem 1.1
+  relationship: background
+  author_endorsement: n/a
+  note: 'doi:10.4310/jdg/1207834551. Assumed in Lean, not proved: FKPLongDehnFilling.'
+- title: Cusp areas of Farey manifolds and applications to knot theory
+  authors:
+  - David Futer
+  - Efstratia Kalfagianni
+  - Jessica S. Purcell
+  id: https://arxiv.org/abs/0808.2716
+  type: paper
+  location: Int. Math. Res. Not. IMRN 2010, no. 23, 4434–4497, Theorems 5.1, 5.5 and 5.6
+  relationship: background
+  author_endorsement: n/a
+  note: 'doi:10.1093/imrn/rnq037. Assumed in Lean, not proved: FKPThreeBraidNormalForm, FKPThreeBraidHyperbolic,
+    FKPThreeBraidVolume.'
+- title: Theorie der Zöpfe
+  authors:
+  - Emil Artin
+  id: https://doi.org/10.1007/BF02950718
+  type: paper
+  location: Abh. Math. Sem. Univ. Hamburg 4 (1925), 47–72
+  relationship: background
+  author_endorsement: n/a
+  note: 'Assumed in Lean, not proved: ArtinBraidGroupPresentation, ArtinBraidClosureInvariance.'
+- title: Über die freie Äquivalenz der geschlossenen Zöpfe
+  authors:
+  - Andrei A. Markov
+  id: https://www.mathnet.ru/eng/sm5359
+  type: paper
+  location: Rec. Math. [Mat. Sbornik] N.S. 1(43) (1936), no. 1, 73–78
+  relationship: adapts
+  author_endorsement: n/a
+  note: 'The written proof of (C) uses Markov destabilisation to identify the closure of σ₁⁻¹σ₂σ₃ with the unknot.
+    Lean proves the negative crossing case, that σ₁⁻¹ on two strands closes to the unknot, by an explicit isotopy
+    in orientedAmbientIsotopic_negTwist2_unknot. The lemma orientedAmbientIsotopic_unknot_special4 combines it with
+    the assumed positive stabilization for positive_braid_witnesses_C. Assumed in Lean, not proved: MarkovBraidStabilization,
+    MarkovTheorem.'
+- title: Braid Groups
+  authors:
+  - Christian Kassel
+  - Vladimir Turaev
+  id: https://doi.org/10.1007/978-0-387-68548-9
+  type: book
+  location: Graduate Texts in Mathematics, Springer (2008)
+  relationship: background
+  author_endorsement: n/a
+  note: 'Assumed in Lean, not proved: ArtinBraidClosureInvariance, MarkovBraidStabilization, MarkovTheorem.'
+- title: Hecke algebra representations of braid groups and link polynomials
+  authors:
+  - Vaughan F. R. Jones
+  id: https://doi.org/10.2307/1971403
+  type: paper
+  location: Ann. of Math. 126 (1987), 335–388
+  relationship: adapts
+  author_endorsement: n/a
+  note: 'The written proof of the trace formula uses the Jones and Kauffman–Lins decomposition of Temperley–Lieb diagrams
+    [TL]. Lean proves an operator version in tl_decomp_E0_gen, reducing words to linear combinations with at most
+    one E₀ for tlTrace_E0_shift. Assumed in Lean, not proved: HOMFLYIsotopyInvariance.'
+- title: Temperley–Lieb Recoupling Theory and Invariants of 3-Manifolds
+  authors:
+  - Louis H. Kauffman
+  - Sóstenes L. Lins
+  id: https://doi.org/10.1515/9781400882533
+  type: book
+  location: Annals of Mathematics Studies 134, Princeton University Press (1994)
+  relationship: adapts
+  author_endorsement: n/a
+  note: 'The written proof of the trace formula uses the Jones and Kauffman–Lins decomposition of Temperley–Lieb diagrams
+    [TL]. Lean proves an operator version in tl_decomp_E0_gen, reducing words to linear combinations with at most
+    one E₀ for tlTrace_E0_shift.'
+- title: Tensor Categories
+  authors:
+  - Pavel Etingof
+  - Shlomo Gelaki
+  - Dmitri Nikshych
+  - Victor Ostrik
+  id: https://doi.org/10.1090/surv/205
+  type: book
+  location: American Mathematical Society (2015), Remark 8.10.3
+  relationship: adapts
+  author_endorsement: n/a
+  note: Remark 8.10.3 notes that renormalizing framed link invariants gives invariants of unframed links. The
+    proof in sources/proof.md uses the twist-corrected quantum trace as a knot invariant. Lean proves
+    invariance by checking the Markov moves. Assuming MarkovTheorem, rtBraid_eq_of_isotopic shows that for each
+    ribbon pair, rtBraid gives equal values on any two single-cycle braid words whose closures are ambient
+    isotopic as oriented knots.
+- title: Constructions of fibred knots and links
+  authors:
+  - John R. Stallings
+  id: https://doi.org/10.1090/pspum/032.2/520522
+  type: paper
+  location: Proc. Sympos. Pure Math. 32 (1978), 55–60
+  relationship: background
+  author_endorsement: n/a
+  note: 'Assumed in Lean, not proved: StallingsPositiveBraidGenus.'
+- title: On unknotting fibered positive knots and braids
+  authors:
+  - Marc Kegel
+  - Lukas Lewark
+  - Naageswaran Manikandan
+  - Filip Misev
+  - Léo Mousseau
+  - Marithania Silvero
+  id: https://arxiv.org/abs/2312.07339
+  type: paper
+  location: arXiv:2312.07339v2, Theorem 1.2
+  relationship: background
+  author_endorsement: n/a
+  note: 'doi:10.2422/2036-2145.202401_001. Theorem 1.2 gives u(K) ≤ g(K) by exhibiting g(K) unknotting changes in every positive braid diagram of a knot K. Lean takes this bound as part of the hypothesis KegelPositiveBraidUnknotting.'
+- title: Braided surfaces and Seifert ribbons for closed braids
+  authors:
+  - Lee Rudolph
+  id: https://doi.org/10.1007/BF02564622
+  type: paper
+  location: Comment. Math. Helv. 58 (1983), 1–37
+  relationship: background
+  author_endorsement: n/a
+  note: 'For a knot K that closes a positive braid, Rudolph gives the upper bound u(K) ≤ g(K). Lean takes this bound as part of the hypothesis KegelPositiveBraidUnknotting.'
+- title: Quasipositivity as an obstruction to sliceness
+  authors:
+  - Lee Rudolph
+  id: https://arxiv.org/abs/math/9307233
+  type: paper
+  location: Bull. Amer. Math. Soc. 29 (1993), 51–59
+  relationship: background
+  author_endorsement: n/a
+  note: 'doi:10.1090/S0273-0979-1993-00397-5. For a knot K that closes a positive braid, the slice-Bennequin inequality gives u(K) ≥ g(K). Lean takes this bound as part of the hypothesis KegelPositiveBraidUnknotting.'
+- title: Braids and the Jones polynomial
+  authors:
+  - John Franks
+  - R. F. Williams
+  id: https://doi.org/10.1090/S0002-9947-1987-0896009-2
+  type: paper
+  location: Trans. Amer. Math. Soc. 303 (1987), 97–108
+  relationship: background
+  author_endorsement: n/a
+  note: 'Assumed in Lean, not proved: FranksWilliamsBraidIndex.'
+lean:
+  version: leanprover/lean4:v4.35.0
+  mathlib_version: v4.35.0
+  target: UnboundedHyperbolicVolumeAmongKnotsFixedBraid
+  challenge_file: Challenge.lean
+  solution_file: Solution.lean
+  comparator_config: comparator.json
+  verify_file: UnboundedHyperbolicVolumeAmongKnotsFixedBraid/Verify.lean
+  sanity_file: UnboundedHyperbolicVolumeAmongKnotsFixedBraid/Sanity.lean
+verification:
+  status: verified
+  compared_theorems: 5
+  exact_claims: 10
+  total_claims: 10
+  sorry_count: 0
+  native_decide_count: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  human_refereed: false
+  disclosure: Generated and checked by AI systems. No human mathematician has yet refereed the proof.
+related_formalizations: []
+status:
+  scope: Four theorems, the parts (A) to (D). A fifth compared theorem is their conjunction and adds no result. They assume 33
+    theorems from the literature on hyperbolic geometry, surface topology and knot theory, each a separate hypothesis.
+    One of them, Thurston on mapping tori, is cited from a preprint.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    models: []
+    framework: Lean 4 and Mathlib
+    tool_setup: Lean 4 v4.35.0 checks the proofs. Verify.lean prints the axioms of each declaration listed in it,
+      the five compared theorems included.
+    prompting_notes: AI systems wrote the statements, the sanity theorems and the Lean 4 proofs.
+  spend_usd: not tracked
+  notes: "The human author built and operated the automated workflow and oversees release decisions. AI systems did the mathematical discovery, the written proof and the Lean 4 formalization. The Lean 4 kernel checked the proofs of the library. The proofs in Challenge.lean are placeholders. Specific AI model names and versions are not included in this archive."
+fidelity:
+  divergences: The five theorems assume 33 theorems from the literature, registered in fidelity.json. The stable translation
+    length is defined as an infimum and the HOMFLY polynomial by a trace; the module WrittenForms proves the limit
+    (for distance-preserving maps of a connected graph to itself) and the skein relation of the written statement.
+    The Lean proof does not use Fox colourings or diagrams of the Temperley–Lieb algebra; it uses Burau matrices
+    at t = -1 and cell modules instead.
+review:
+  status: unchecked
+  reviewers: []
+  notes: No human mathematician has yet refereed the proof.
+alignment:
+  namespace: UnboundedHyperbolicVolumeAmongKnotsFixedBraid
+  theorems:
+  - name: kernel_principle_A
+    informal: Let n ≥ 3, let N_1, ..., N_r (r ≥ 0) be normal subgroups of B_n, none contained in the centre, and
+      let β be in B_n. There are c, C > 0, a natural number k_0, and pure braids h_k in every N_i, of exponent sum
+      0 and word length at most C·k, such that for all k ≥ k_0 and all integers m the closure of h_k β Δ^(2m) is
+      hyperbolic with volume at least c·k. Assumes 21 theorems from the literature.
+  - name: sharp_volume_dichotomy_B
+    informal: 'Let Q be a finite set of roots of unity without 1 and -1, v ≥ 0 an integer, R a finite family of
+      pairs of a ribbon fusion category over C and a simple object, F a finite family of finite groups, and an
+      integer b ≥ 1. Let I be the joint invariant of the HOMFLY slices at Q, the rational Vassiliev invariants of order at most
+      v, the Reshetikhin–Turaev invariants for R and the homomorphism counts for F. These are equivalent: every
+      fibre of I on knots of braid index at most b has bounded hyperbolic volume; the fibre of the unknot has; b
+      ≤ 2, or b = 3 and q^2 = -1 for some q in Q. If b = 3 and some q in Q has q^2 = -1, every hyperbolic knot K
+      of braid index 3 has vol(K) < (153/10)·log(det(K) + 2). If b ≥ 3 and no q in Q has q^2 = -1, every nonempty
+      fibre is unbounded. If b ≥ 4 and some q in Q has q^2 = -1, the fibre of every knot of braid index at most
+      4 is unbounded. Assumes 30 theorems from the literature.'
+  - name: positive_braid_witnesses_C
+    informal: Let S be a finite set of roots of unity, J an oriented knot and an integer n ≥ max(3, b(J)). Assume that -1 is
+      not in S, or that n ≥ 5 is odd, or that n = 4 and J is isotopic to the unknot. There are c > 0 and hyperbolic
+      knots K_j, j = 0, 1, 2, ..., isotopic to closures of positive braids and of braid index n, with V_{K_j}(z)
+      = V_J(z) for all z in S, u(K_j) = g(K_j), vol(K_j) ≥ c·g(K_j), and g(K_j) tending to infinity. Assumes 27
+      theorems from the literature.
+  - name: whole_alexander_dichotomy_D
+    informal: Consider the fibres of the full Alexander polynomial on oriented knots of braid index at most b, for
+      a natural number b. If b ≤ 3, every fibre has bounded hyperbolic volume. If b ≥ 5, every nonempty fibre is
+      unbounded. If b = 4 and some nonempty fibre has bounded volume, the unreduced Burau representation of B_4
+      is faithful. Assumes 28 theorems from the literature.
+  - name: braid_normal_subgroups_volume_dichotomy
+    informal: The conjunction of the conclusions of kernel_principle_A, sharp_volume_dichotomy_B, positive_braid_witnesses_C
+      and whole_alexander_dichotomy_D, each under its own conditions as given above. Assumes all 33 theorems from the literature.

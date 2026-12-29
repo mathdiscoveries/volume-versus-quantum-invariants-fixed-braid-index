@@ -1,0 +1,314 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that the audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does.",
+  "files": [
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "a50f6d6d36b9d84b9bc29825b09055a15b681a6488c2f8c4065d0f70f2ab35af",
+      "source_lines": 10,
+      "reader_sha256": "464627ed81f6671ee76063d93fbec646305095ee09c186e6674962a916dafa82",
+      "reader_lines": 11,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "9b06b2a82951b67df143522a1d844c0ba301d8ca4de35bff0bfc192312ace53b",
+      "source_lines": 156,
+      "reader_sha256": "2d9b71043a99f9b3fbe67b61593b7a09b0288b1e421bffd7ceece1e11ca2221b",
+      "reader_lines": 158,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid/Invariants.lean",
+      "source_sha256": "7e42b3c556a5f1c6a1102642638744701daa8580da45b62cfb86634d5294b143",
+      "source_lines": 531,
+      "reader_sha256": "7e42b3c556a5f1c6a1102642638744701daa8580da45b62cfb86634d5294b143",
+      "reader_lines": 531,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "b4169968f26f5a1dd02cc599348dae2efdbb42be0246a335c1fabac2d75ec63f",
+      "dossier_code_sha256": "9139857d5c3be7448e8847e0bdd816ec143d1b8f856051a9a73ca6d0c625d619",
+      "dossier_doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ],
+        [
+          127,
+          false,
+          "decl_doc"
+        ],
+        [
+          181,
+          false,
+          "decl_doc"
+        ],
+        [
+          190,
+          false,
+          "decl_doc"
+        ],
+        [
+          205,
+          false,
+          "decl_doc"
+        ],
+        [
+          206,
+          false,
+          "decl_doc"
+        ],
+        [
+          217,
+          false,
+          "decl_doc"
+        ],
+        [
+          223,
+          false,
+          "decl_doc"
+        ],
+        [
+          246,
+          false,
+          "decl_doc"
+        ],
+        [
+          258,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid/PositiveWitnesses.lean",
+      "source_sha256": "805bb8606819e361bc4987dfa70675db7bdb52f46dcb0489673b2b8061224cea",
+      "source_lines": 1036,
+      "reader_sha256": "805bb8606819e361bc4987dfa70675db7bdb52f46dcb0489673b2b8061224cea",
+      "reader_lines": 1036,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "1e2fb82ee6e96fcaa6edc0d5834ea0dbf880bb66fcb21516de2f12ea0c5d1ece",
+      "dossier_code_sha256": "b70d5eb32cd7d6e96381eb8137f9212c096d2667b9c5178421ce3832dd90f88e",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          206,
+          false,
+          "decl_doc"
+        ],
+        [
+          212,
+          false,
+          "decl_doc"
+        ],
+        [
+          240,
+          false,
+          "decl_doc"
+        ],
+        [
+          244,
+          false,
+          "decl_doc"
+        ],
+        [
+          257,
+          false,
+          "decl_doc"
+        ],
+        [
+          297,
+          false,
+          "decl_doc"
+        ],
+        [
+          312,
+          false,
+          "mod_doc"
+        ],
+        [
+          312,
+          false,
+          "decl_doc"
+        ],
+        [
+          324,
+          false,
+          "decl_doc"
+        ],
+        [
+          342,
+          false,
+          "decl_doc"
+        ],
+        [
+          385,
+          false,
+          "decl_doc"
+        ],
+        [
+          407,
+          false,
+          "decl_doc"
+        ],
+        [
+          428,
+          false,
+          "decl_doc"
+        ],
+        [
+          492,
+          false,
+          "mod_doc"
+        ],
+        [
+          492,
+          false,
+          "decl_doc"
+        ],
+        [
+          499,
+          false,
+          "decl_doc"
+        ],
+        [
+          561,
+          false,
+          "mod_doc"
+        ],
+        [
+          561,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid/fidelity-packet-record.json",
+      "source_sha256": "777c8fef5b4326524f52da8e23e040d28f9d618b22ce5467037fecfa439224b7",
+      "source_lines": 762,
+      "reader_sha256": "4b679af54b2ba26091e32626be230fc2bfe06a873faa8976ef34a59213f83d54",
+      "reader_lines": 757,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid/fidelity.json",
+      "source_sha256": "f2f5441462dbcc12a934c3085af6a61d2ffcd1d08cbb8a3f440dd909b6141f61",
+      "source_lines": 890,
+      "reader_sha256": "3aa4a65f1e310c66c2426fe127f43104a4b262f8fae5709e8fd6cc6f8424be96",
+      "reader_lines": 872,
+      "summary": "standalone reader metadata export; reader prose normalized"
+    },
+    {
+      "path": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid/receipt.json",
+      "source_sha256": "5595a72b4768a295d7c52aabec4a995a1b31412c9c993bb441a5339c700927ee",
+      "source_lines": 15735,
+      "reader_sha256": "5e4a8b1d64b7b11433ed7717127bcab07d2fa9996f5ef6ae50c2870904170670",
+      "reader_lines": 13932,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "534ed3554622b8d7bcbca3d1698da6fc68003536dcdde24c1913b9e28e56c7d2",
+      "source_lines": 693,
+      "reader_sha256": "a5513c9bae98f240e25acba3055132b9be0d1d44bbdf0917d02900c1dd280a4c",
+      "reader_lines": 688,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "sources/litsearch.md",
+      "source_sha256": "1655e3fe9bc370616e1ec4f66d2cc055423162fb1ec507da30e220b92ee2a2c1",
+      "source_lines": 80,
+      "reader_sha256": "26ff7cc93a07eb85274962ae6bbea9c52d8dd06f06479c49f26c70f8b3d7af25",
+      "reader_lines": 82,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "sources/proof.md",
+      "source_sha256": "622fe522f4df25b1118bce28d1065c994c850cfb577e42f89b1296a71d4e1e00",
+      "source_lines": 397,
+      "reader_sha256": "bb37a760f1edb225546d27d2a149ba09ae56ac5de867806228543231d3e58ac6",
+      "reader_lines": 399,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

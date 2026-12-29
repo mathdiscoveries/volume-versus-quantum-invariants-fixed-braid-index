@@ -1,0 +1,757 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "b3ce559a8fd8c1c485a33cd7382cd9ac2c2d346cf845f160c9dfb969dc639c1a",
+    "lake-manifest.json": "2efbd81eb70dcf3430d2ba2c2ddd7b2f8cb19bc1148ca493f37a02486fa73d8f",
+    "lakefile.toml": "589ebd041c16983aa42ced3f3d2c1991afb6654d9c02335ffbfc9b22766a87c7",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "b7d2647aee977311207e618122eddab12ec5480555a412de876352196a9e46f8",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BirmanBraidMappingClass",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BraidGroup",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BraidGroupCenter",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BraidWord",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPLongDehnFilling",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FranksWilliamsBraidIndex",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FuterSchleimerCuspHeight",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FuterSchleimerCuspHeight",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.IsGeneric3Braid",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.IsNonGeneric3Braid",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.IsPositiveWord",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MarkovBraidStabilization",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MarkovMove",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MostowPrasadRigidity",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Equiv.Perm"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.StallingsPositiveBraidGenus",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.adjSwap",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.alexanderOfHOMFLY",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Int"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.alexanderOfHOMFLY",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Int"
+        ],
+        "kind": "modulo_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.alexanderOfHOMFLY",
+        "details": [
+          "Int.toNat",
+          "Int.toNat at HDiv.hDiv"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.altBraid3",
+        "details": [
+          "Inv.inv"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.altBraid3",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.artinLetter",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at FreeGroup"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.artinLetter",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.artinRels",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at FreeGroup"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.artinWord",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidIndex",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidOf",
+        "details": [
+          "Inv.inv"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidOf",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidRels",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at FreeGroup"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidRels",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidWordToMod",
+        "details": [
+          "Classical.choose"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braid_normal_subgroups_volume_dichotomy",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braid_normal_subgroups_volume_dichotomy",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braid_normal_subgroups_volume_dichotomy",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.burauLetterMat",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.burauWordMat",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.circleParam",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.closedBraidKnotMap",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Equiv.Perm"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.crossingStrand",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.cuspArea",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.cuspHeight",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.cuspSlopeLen",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.fareyCurveMap",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Int"
+        ],
+        "kind": "modulo_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.fareyDet",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.foxStep",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.foxWord",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.fullTwist",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.geomInter",
+        "details": [
+          "InfSet.sInf",
+          "Nat.card"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.gromovProd",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.heckeStep",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.heckeWord",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.homCountKnot",
+        "details": [
+          "InfSet.sInf",
+          "Nat.card"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.homflyKnot",
+        "details": [
+          "Classical.epsilon"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.homflySliceAt",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Complex"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.hypDist",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.hypVol",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.jonesOfHOMFLY",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Int"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.jonesOfHOMFLY",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Int"
+        ],
+        "kind": "modulo_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.jonesOfHOMFLY",
+        "details": [
+          "Int.toNat",
+          "Int.toNat at HDiv.hDiv"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.kernel_principle_A",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.laurentEvalNegOne",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Int"
+        ],
+        "kind": "modulo_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modActArc",
+        "details": [
+          "Classical.choose"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modActCurve",
+        "details": [
+          "Classical.choose"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modActPMF",
+        "details": [
+          "Classical.choose"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modInv",
+        "details": [
+          "Classical.choose"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.modMul",
+        "details": [
+          "Classical.choose"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.rfcGenAct",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.rfcScalar",
+        "details": [
+          "Classical.epsilon"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.rfcWordAct",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.rtKnot",
+        "details": [
+          "Classical.epsilon"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.seifertGenus",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.seifertGlue",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.sharp_volume_dichotomy_B",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.sharp_volume_dichotomy_B",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.sigma",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.sl2ActFarey",
+        "details": [
+          "Classical.choose"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.stableTransLen",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.stableTransLen",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.stepPos",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.strandAt",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.strandAt",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.strandPoints",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.strandPoints",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.toS3",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.toS3",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.torusBraid2",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.torusToSphere4",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.torusToSphere4",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.unknot",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.unknottingNumber",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.vOct",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.vOct",
+        "details": [
+          "Real.log",
+          "intervalIntegral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.vol",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.whole_alexander_dichotomy_D",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.wordExpSum",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.wordLength",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.wordLength",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.wordPerm",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      }
+    ],
+    "nonvacuity": {
+      "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braid_normal_subgroups_volume_dichotomy": "∃ (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MostowPrasadRigidity) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BirmanBraidMappingClass) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BraidGroupCenter) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BraidAxisDehnFilling) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonPMFCompactHausdorff) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonCurveEmbeddingPMF) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.NielsenThurstonDynamics) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.PseudoAnosovUniqueErgodicity) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.DehnTwistConvergence) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonPennerPseudoAnosov) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FarbMargalitCurveFaithful) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FourPuncturedSphereSlopes) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FourPuncturedSpherePSL2) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MasurMinskyHyperbolic) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MasurMinskyPositiveTranslation) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.KlarreichBoundary) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BridsonHaefligerQuasiGeodesic) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ArcGraphConnected) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonMappingTorusHyperbolic) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FuterSchleimerCuspHeight) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPLongDehnFilling) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPThreeBraidNormalForm) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPThreeBraidHyperbolic) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPThreeBraidVolume) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.TorusKnot2NonHyperbolic) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ArtinBraidGroupPresentation) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ArtinBraidClosureInvariance) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MarkovBraidStabilization) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.HOMFLYIsotopyInvariance) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MarkovTheorem) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.StallingsPositiveBraidGenus) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.KegelPositiveBraidUnknotting) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FranksWilliamsBraidIndex), True",
+      "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.kernel_principle_A": "∃ (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MostowPrasadRigidity) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BirmanBraidMappingClass) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BraidGroupCenter) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BraidAxisDehnFilling) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonPMFCompactHausdorff) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonCurveEmbeddingPMF) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.NielsenThurstonDynamics) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.PseudoAnosovUniqueErgodicity) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.DehnTwistConvergence) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonPennerPseudoAnosov) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FarbMargalitCurveFaithful) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FourPuncturedSphereSlopes) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FourPuncturedSpherePSL2) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MasurMinskyHyperbolic) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MasurMinskyPositiveTranslation) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.KlarreichBoundary) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BridsonHaefligerQuasiGeodesic) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ArcGraphConnected) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonMappingTorusHyperbolic) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FuterSchleimerCuspHeight) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPLongDehnFilling) (n : ℕ) (_ : 3 ≤ n) (r : ℕ) (N : Fin r → Subgroup (UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BraidGroup n)) (_ : ∀ (i : Fin r), (N i).Normal) (_ : ∀ (i : Fin r), ¬N i ≤ Subgroup.center (UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BraidGroup n)) (β : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BraidGroup n), True",
+      "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.positive_braid_witnesses_C": "∃ (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MostowPrasadRigidity) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BirmanBraidMappingClass) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BraidGroupCenter) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BraidAxisDehnFilling) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonPMFCompactHausdorff) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonCurveEmbeddingPMF) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.NielsenThurstonDynamics) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.PseudoAnosovUniqueErgodicity) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.DehnTwistConvergence) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonPennerPseudoAnosov) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FarbMargalitCurveFaithful) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FourPuncturedSphereSlopes) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FourPuncturedSpherePSL2) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MasurMinskyHyperbolic) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MasurMinskyPositiveTranslation) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.KlarreichBoundary) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BridsonHaefligerQuasiGeodesic) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ArcGraphConnected) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonMappingTorusHyperbolic) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FuterSchleimerCuspHeight) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPLongDehnFilling) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ArtinBraidClosureInvariance) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MarkovBraidStabilization) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.HOMFLYIsotopyInvariance) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.StallingsPositiveBraidGenus) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.KegelPositiveBraidUnknotting) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FranksWilliamsBraidIndex) (S : Finset ℂ) (_ : ∀ z ∈ S, UnboundedHyperbolicVolumeAmongKnotsFixedBraid.IsRootOfUnity z) (J : Circle → UnboundedHyperbolicVolumeAmongKnotsFixedBraid.S3) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.IsOrientedKnot J) (n : ℕ) (_ : max 3 (UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braidIndex J) ≤ n) (_ : -1 ∉ S ∨ 5 ≤ n ∧ Odd n ∨ n = 4 ∧ UnboundedHyperbolicVolumeAmongKnotsFixedBraid.OrientedAmbientIsotopic J UnboundedHyperbolicVolumeAmongKnotsFixedBraid.unknot), True",
+      "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.sharp_volume_dichotomy_B": "∃ (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MostowPrasadRigidity) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BirmanBraidMappingClass) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BraidGroupCenter) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BraidAxisDehnFilling) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonPMFCompactHausdorff) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonCurveEmbeddingPMF) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.NielsenThurstonDynamics) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.PseudoAnosovUniqueErgodicity) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.DehnTwistConvergence) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonPennerPseudoAnosov) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FarbMargalitCurveFaithful) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FourPuncturedSphereSlopes) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FourPuncturedSpherePSL2) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MasurMinskyHyperbolic) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MasurMinskyPositiveTranslation) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.KlarreichBoundary) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BridsonHaefligerQuasiGeodesic) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ArcGraphConnected) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonMappingTorusHyperbolic) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FuterSchleimerCuspHeight) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPLongDehnFilling) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPThreeBraidNormalForm) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPThreeBraidHyperbolic) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPThreeBraidVolume) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.TorusKnot2NonHyperbolic) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ArtinBraidGroupPresentation) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ArtinBraidClosureInvariance) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MarkovBraidStabilization) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.HOMFLYIsotopyInvariance) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MarkovTheorem) (Q : Finset ℂ) (_ : ∀ q ∈ Q, UnboundedHyperbolicVolumeAmongKnotsFixedBraid.IsRootOfUnity q ∧ q ≠ 1 ∧ q ≠ -1) (v : ℕ) (rR : ℕ) (rF : ℕ) (R : Fin rR → UnboundedHyperbolicVolumeAmongKnotsFixedBraid.RibbonPair) (F : Fin rF → UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FiniteGroup) (b : ℕ) (_ : 1 ≤ b), True",
+      "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.whole_alexander_dichotomy_D": "∃ (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MostowPrasadRigidity) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BirmanBraidMappingClass) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BraidGroupCenter) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BraidAxisDehnFilling) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonPMFCompactHausdorff) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonCurveEmbeddingPMF) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.NielsenThurstonDynamics) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.PseudoAnosovUniqueErgodicity) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.DehnTwistConvergence) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonPennerPseudoAnosov) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FarbMargalitCurveFaithful) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FourPuncturedSphereSlopes) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FourPuncturedSpherePSL2) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MasurMinskyHyperbolic) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MasurMinskyPositiveTranslation) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.KlarreichBoundary) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.BridsonHaefligerQuasiGeodesic) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ArcGraphConnected) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ThurstonMappingTorusHyperbolic) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FuterSchleimerCuspHeight) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPLongDehnFilling) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPThreeBraidNormalForm) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPThreeBraidHyperbolic) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.FKPThreeBraidVolume) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.TorusKnot2NonHyperbolic) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.ArtinBraidClosureInvariance) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.MarkovBraidStabilization) (_ : UnboundedHyperbolicVolumeAmongKnotsFixedBraid.HOMFLYIsotopyInvariance) (b : ℕ), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braid_normal_subgroups_volume_dichotomy": "7d3fac06d2d511c74003ff783edfc6874f9b41310daa06918daeda138ee928c4",
+      "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.kernel_principle_A": "86985fe5ac07e4a3e376fac08e14c9558ffc4e637748c0bcd2d22feccd8951fa",
+      "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.positive_braid_witnesses_C": "ec3cb135089c168489a36bc3303337fadeba8d698e2f1aac53b5c7dc0549b78b",
+      "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.sharp_volume_dichotomy_B": "c0b6dfbce9574c7d90814c264789b9196fd9a8a866b0142076c243ca05264b25",
+      "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.whole_alexander_dichotomy_D": "d505560d32bcef1bf5680a5a83c90163785ca0bbb58425ca165b5d4a091e6431"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid"
+}

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.kernel_principle_A",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.sharp_volume_dichotomy_B",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.positive_braid_witnesses_C",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.whole_alexander_dichotomy_D",
+    "UnboundedHyperbolicVolumeAmongKnotsFixedBraid.braid_normal_subgroups_volume_dichotomy"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "enable_nanoda": false
+}
