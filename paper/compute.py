@@ -16,7 +16,7 @@ from itertools import product
 # First Party
 from ouropen_emit import Emitter
 
-VOLUME = 3.6638623768  # volume of the regular ideal octahedron
+VOLUME = 3.6638623768  # 10-decimal upper bound on the volume v_8 = 3.663862376708876... of the regular ideal octahedron
 
 
 def inv(w):
