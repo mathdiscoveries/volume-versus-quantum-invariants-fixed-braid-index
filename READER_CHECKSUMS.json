@@ -1,6 +1,6 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that the audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does.",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
     {
       "path": "CITATION.cff",
@@ -12,10 +12,10 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "9b06b2a82951b67df143522a1d844c0ba301d8ca4de35bff0bfc192312ace53b",
-      "source_lines": 156,
-      "reader_sha256": "2d9b71043a99f9b3fbe67b61593b7a09b0288b1e421bffd7ceece1e11ca2221b",
-      "reader_lines": 158,
+      "source_sha256": "2637f65296ada086ce248cc0cf48875c0b377af76bac6ab927fc07ff52f99dd1",
+      "source_lines": 157,
+      "reader_sha256": "0eedc8a30755dac38dc0ee8987cd46f5bffcf6b0394af3ac8c33066bdbbaa96e",
+      "reader_lines": 159,
       "summary": "reader checksum note added"
     },
     {
@@ -280,7 +280,7 @@
     },
     {
       "path": "UnboundedHyperbolicVolumeAmongKnotsFixedBraid/receipt.json",
-      "source_sha256": "5595a72b4768a295d7c52aabec4a995a1b31412c9c993bb441a5339c700927ee",
+      "source_sha256": "dbc471c51b5315c04a54f9e514fe5b2f0fc5501e6e411470e355d23e43732ea0",
       "source_lines": 15735,
       "reader_sha256": "5e4a8b1d64b7b11433ed7717127bcab07d2fa9996f5ef6ae50c2870904170670",
       "reader_lines": 13932,
@@ -306,7 +306,7 @@
       "path": "sources/proof.md",
       "source_sha256": "622fe522f4df25b1118bce28d1065c994c850cfb577e42f89b1296a71d4e1e00",
       "source_lines": 397,
-      "reader_sha256": "bb37a760f1edb225546d27d2a149ba09ae56ac5de867806228543231d3e58ac6",
+      "reader_sha256": "784d209c0b10dc8285aadaf2fa867f122a26f2d6be21db13e0d7124eb7872eee",
       "reader_lines": 399,
       "summary": "standalone reader metadata export"
     }

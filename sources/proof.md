@@ -1,6 +1,6 @@
 # Proof: normal subgroups of braid groups, hyperbolic volume, and knots with equal quantum invariants
 
-> This package omits the external scripts described here.
+> This package omits the external script described here. It includes `compute.py`.
 
 ## The statement
 
@@ -22,7 +22,7 @@ Additional conventions: word length in B_n is measured in the generators σ_1^{�
 
 (D) Whole Alexander polynomial. On knots of braid index ≤b, every fibre of the full Alexander polynomial has bounded volume if b≤3, and every nonempty fibre has unbounded volume if b≥5. If b=4 and even one nonempty fibre has bounded volume, then the Burau representation of B_4 is faithful.
 
-All four parts are proved below: (A) in Section 2, (B) in Section 4, (C) in Section 5, (D) in Section 6. Section 1 lists the published theorems that are used, with their hypotheses. Here the external script denotes the original verification script. The companion paper supplies the external script for the three computations used in its proofs and the two tests in Section 8. No human mathematician has yet refereed the proof.
+All four parts are proved below: (A) in Section 2, (B) in Section 4, (C) in Section 5, (D) in Section 6. Section 1 lists the published theorems that are used, with their hypotheses. Here the external script denotes the original verification script. The companion paper supplies `compute.py` for the three computations used in its proofs and the two tests in Section 8. No human mathematician has yet refereed the proof.
 
 ## 0. Notation
 
